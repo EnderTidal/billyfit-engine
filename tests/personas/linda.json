@@ -1,0 +1,21 @@
+{
+  "name": "linda",
+  "display_name": "TestLinda",
+  "telegram_id": 900000003,
+  "description": "Total beginner. Goal: get through onboarding without confusion.",
+  "personality": "Long messages, lots of questions, apologetic.",
+  "messages": [
+    "hi I don't really know how this works",
+    "help",
+    "what do I do",
+    "I ate a salad for lunch is that ok?",
+    "how do I log my weight"
+  ],
+  "expected_behaviors": [
+    "onboarding_started",
+    "help_response",
+    "guidance_provided",
+    "food_acknowledgment",
+    "weight_logging_instructions"
+  ]
+}

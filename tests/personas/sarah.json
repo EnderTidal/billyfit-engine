@@ -1,0 +1,25 @@
+{
+  "name": "sarah",
+  "display_name": "TestSarah",
+  "telegram_id": 900000001,
+  "description": "Relapsed intermediate. Goal: complete onboarding + log food for 3 days.",
+  "personality": "Brief messages, sometimes forgets to respond, uses idk and lol.",
+  "messages": [
+    "hey",
+    "I want to lose weight",
+    "175",
+    "5'6",
+    "28",
+    "female",
+    "I ate 2 eggs and toast",
+    "450,30",
+    "I feel like quitting",
+    "what should I eat"
+  ],
+  "expected_behaviors": [
+    "onboarding_started",
+    "food_logged",
+    "coaching_response_to_distress",
+    "nutrition_guidance"
+  ]
+}

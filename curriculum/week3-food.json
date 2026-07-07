@@ -1,0 +1,43 @@
+{
+  "week": 3,
+  "pillar": "food",
+  "title": "Food: Awareness Before Restriction",
+  "adherence_tier": "medium",
+  "days": [
+    {
+      "day": 1,
+      "title": "Photo Your Plate",
+      "action": "Photo every meal today. No calorie counting — just visual awareness.",
+      "lesson": "Billy's first rule of food: we're NOT starting with calories. We're starting with awareness.\n\nA Kaiser Permanente study found that people who tracked food lost TWICE as much weight — and consistency mattered more than precision (Am J Prev Med, 2008).\n\nForget MyFitnessPal for now. This week, just photo everything you eat. Every meal, every snack. No calorie counting. No guilt. Just a visual diary.\n\nWhy photos? They slow you down. They make invisible eating visible. And they're 10x easier than logging macros. Most people have no idea what they actually eat until they see it laid out.",
+      "challenge": "Photo every meal today. Review them tonight — no judgment, just notice."
+    },
+    {
+      "day": 2,
+      "title": "Protein Priority",
+      "action": "Eat a palm-sized protein source at every meal today.",
+      "lesson": "If Billy could give you ONE nutrition rule: eat more protein.\n\nWhen you diet, your body burns muscle AND fat. Protein prevents that. A meta-analysis of 3,218 people found that 1.3g protein per kg bodyweight per day significantly prevented muscle loss during dieting (Clin Nutr ESPEN, 2024).\n\nSimplified: a palm-sized portion of protein at every meal. Chicken breast = ~40g. Eggs (3) = ~18g. Whey scoop = ~25g. Greek yogurt = ~15g.\n\nDon't obsess over the other macros yet. Nail protein and everything else gets easier — it kills cravings, preserves muscle, and keeps you fuller longer.",
+      "challenge": "Hit a protein source at every meal today. Photo it and send to Billy."
+    },
+    {
+      "day": 3,
+      "title": "The 80/20 Rule",
+      "action": "Eat 80% whole foods today. Use that 20% guilt-free zone.",
+      "lesson": "The 80/20 rule of nutrition: eat whole, minimally processed food 80% of the time. The other 20%? Live your life. Pizza with your kids counts as living.\n\nNo food is evil. Demonizing carbs or fat just creates a restrict-binge cycle. Dr. Layne Norton says it simply: adherence is THE predictor of diet success. A rigid diet you quit in 3 weeks loses to a flexible approach you follow for 3 years.\n\nOn timing: eating most of your food earlier in the day helps. Research shows late-night eating increases fat storage independent of total calories (Obesity, 2014).\n\nFlexibility isn't weakness. It's strategy.",
+      "challenge": "80% whole foods today. Use your 20% on something you enjoy. No food jail."
+    },
+    {
+      "day": 4,
+      "title": "Staggered Cuts, Not Crash Diets",
+      "action": "Review your meal photos — could you eat 10% less without suffering?",
+      "lesson": "Crash diets are a scam. You lose weight fast, your metabolism adapts, and you regain it all plus interest. The research calls it metabolic adaptation — your body literally fights back (Obesity, 2016).\n\nThe smart approach (Norton & Israetel agree): staggered cuts. Small deficit for 4-8 weeks, then eat at maintenance for 2-4 weeks. Repeat. Your metabolism stays responsive. Your hormones stay regulated. You actually keep the weight off.\n\nThink of it like rest days for your diet. You don't train 7 days straight. Don't diet 52 weeks straight either.\n\nSmall, sustainable deficits compound. Aggressive cuts rebound. Every time.",
+      "challenge": "Look at your meal photos this week. Could you eat 10% less and feel fine? Tell Billy."
+    },
+    {
+      "day": 5,
+      "title": "Week 3 Review: Your Food Awareness",
+      "action": "Review your food data with Billy. Check the sleep-food connection.",
+      "lesson": "Week 3 done. Three questions:\n\n1. Did you photo most meals?\n2. Did you hit protein at every meal most days?\n3. Did you notice the sleep-food connection from Week 2?\n\nThat last one is the cascade in action. Bad sleep = more ghrelin = harder food choices. Now you can SEE it in your own data.\n\nYou didn't count a single calorie this week. You built awareness, prioritized protein, and learned that flexibility beats rigidity. That's more than most diet plans teach in a month.\n\nNext week: Exercise depth. But not punishment — movement. The kind you actually keep doing.",
+      "challenge": "Answer Billy's 3 review questions. Spot one pattern between sleep and food."
+    }
+  ]
+}

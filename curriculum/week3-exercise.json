@@ -1,0 +1,56 @@
+{
+  "week": 3,
+  "pillar": "exercise",
+  "title": "Exercise: Move More, Overthink Less",
+  "days": [
+    {
+      "day": 1,
+      "title": "NEAT and Steps: The Invisible Calorie Burn",
+      "action": "Hit 7,000 steps today. Use your phone or watch to track.",
+      "lesson": "Your gym session burns 200-400 calories. Your NEAT — non-exercise activity thermogenesis — can swing by 2,000 calories per day. That's walking, standing, fidgeting, taking stairs, pacing during phone calls. The unglamorous stuff that actually moves the needle.\n\nA landmark study in Science (2005) found that obese individuals sat 2.5 hours more per day than lean individuals. Not less gym time — less MOVEMENT time. The lean group burned an extra 350 calories daily just by not sitting still.\n\nStep counts are the simplest proxy for NEAT. Research from JAMA Internal Medicine (2019) found that even 4,400 steps per day significantly reduced mortality risk compared to 2,700 steps. The sweet spot for health benefits plateaus around 7,500. You don't need 10,000 — that number came from a 1965 Japanese pedometer marketing campaign, not science.",
+      "challenge": "Hit 7,000 steps today. Walk after meals, take stairs, pace during calls. Tell Billy your count tonight."
+    },
+    {
+      "day": 2,
+      "title": "Gym vs Home: Pick Your Arena",
+      "action": "Do ONE set of push-ups, squats, or any bodyweight exercise. Just one set.",
+      "lesson": "The best gym is the one you'll actually go to. For some people that's a CrossFit box, for others it's their living room floor. Both work.\n\nA 2016 study in J Strength Cond Res found no significant difference in strength gains between free weights and bodyweight exercises in untrained individuals over 8 weeks. For beginners, the stimulus is the stimulus. Your muscles don't know if you're in a $200/month gym or your garage.\n\nThe real question isn't equipment — it's friction. Every barrier between you and exercise reduces the chance you'll do it. Gym 30 minutes away? That's 60 minutes of friction. Home workout with zero commute? Way less friction. Remove the friction, and consistency follows.\n\nIf you want a gym, join one close to your daily route. If you want home workouts, clear a 6x6 space and keep it clear. Decision made, move on.",
+      "challenge": "Do one set of push-ups (any variation — wall, knee, full) and one set of bodyweight squats. That's it."
+    },
+    {
+      "day": 3,
+      "title": "Progressive Overload: The Only Way Muscles Grow",
+      "action": "Do the same exercises as yesterday, but add one rep to each set.",
+      "lesson": "Your body adapts to stress, then stops adapting. If you do 10 push-ups every day for a year, you'll get really good at 10 push-ups — and nothing else. Progressive overload means systematically increasing the demand: more reps, more weight, more sets, or less rest.\n\nThis principle was formalized by Dr. Thomas DeLorme in the 1940s rehabilitating WWII soldiers. It's been validated in hundreds of studies since. A 2017 meta-analysis in Sports Medicine confirmed that progressive overload is THE primary driver of hypertrophy and strength gains.\n\nYou don't need complicated periodization yet. Just do slightly more than last time. One extra rep. Five extra pounds. One less second of rest. The compound effect of \"slightly more\" over months is staggering. A person adding one rep per session to push-ups goes from 10 to 100+ in a few months.",
+      "challenge": "Beat yesterday by one rep per exercise. Write down what you did — that's your first workout log."
+    },
+    {
+      "day": 4,
+      "title": "Rest Days: Where Growth Actually Happens",
+      "action": "Take a rest day from structured exercise. Walk, stretch, or do nothing strenuous.",
+      "lesson": "You don't get stronger during workouts. You get stronger between them. Exercise creates microdamage in muscle fibers. Rest, nutrition, and sleep repair and reinforce them — that's adaptation. Skip the recovery and you're just accumulating damage.\n\nA study in J Strength Cond Res (2018) found that training a muscle group more than 4 times per week with insufficient rest led to decreased performance compared to 2-3 times per week with adequate recovery. More is not always more.\n\nRest days aren't laziness — they're part of the program. Active recovery (light walking, mobility work, stretching) is fine and often better than total couch mode. But the key word is LIGHT. If your rest day workout makes you sore, it wasn't a rest day.\n\nBeginners especially need this. Your connective tissue (tendons, ligaments) adapts slower than your muscles. Pushing through soreness is how you get injured in month two and quit by month three.",
+      "challenge": "Take a full rest day. Walk if you want, but no structured exercise. Notice how your body feels."
+    },
+    {
+      "day": 5,
+      "title": "Cardio vs Strength: Stop Picking Sides",
+      "action": "Do 15 minutes of something that gets your heart rate up — walk fast, bike, dance, whatever.",
+      "lesson": "The cardio-vs-weights debate is fake. You need both. They do different things and both matter for health and body composition.\n\nStrength training builds muscle, which raises your basal metabolic rate. Each pound of muscle burns about 6 calories per day at rest vs 2 calories for fat. Over years, this compounds. Strength training also improves bone density, joint stability, and functional independence as you age.\n\nCardio improves cardiovascular health, VO2max, mood, and sleep quality. A 2018 study in JAMA Cardiology found that even 15 minutes of moderate cardio per day reduced cardiovascular mortality by 14%. It also acutely reduces anxiety more effectively than some medications (Psychosomatic Medicine, 2018).\n\nIdeal split for most people: 2-3 strength sessions and 150 minutes of moderate cardio per week. But if you're doing ZERO right now, literally anything is a massive upgrade. Start with what you'll do, optimize later.",
+      "challenge": "Do 15 minutes of any cardio. Walk briskly, bike, dance in your kitchen. Tell Billy what you picked."
+    },
+    {
+      "day": 6,
+      "title": "Consistency Over Intensity: The 80% Rule",
+      "action": "Do a short workout today — 10-15 minutes, any type. The only rule: don't skip it.",
+      "lesson": "The person who exercises at 60% intensity 5 days a week will destroy the person who goes 100% twice a week. Every time. Consistency is the only performance enhancer that actually works long-term.\n\nA 10-year longitudinal study in Br J Sports Med (2019) found that exercise consistency predicted health outcomes better than exercise intensity. The people who showed up regularly — even for short, moderate sessions — had better cardiovascular markers, lower all-cause mortality, and better mental health than the weekend warriors going hard twice a week.\n\nThe 80% rule: show up and give 80%. Not every session needs to be a PR. Not every run needs to be your fastest. When you demand perfection from every workout, you create a mental barrier that makes it easy to skip entirely. \"I don't have the energy for a great workout\" becomes \"I'll just skip today.\" An average workout still beats no workout by infinity percent.",
+      "challenge": "Do a 10-15 minute workout. Anything counts. The only fail state is zero."
+    },
+    {
+      "day": 7,
+      "title": "Workout Logging: What Gets Measured Gets Managed",
+      "action": "No new action today. Review your exercise logs from this week with Billy.",
+      "lesson": "If you're not tracking your workouts, you're guessing. And guessing leads to either stagnation (doing the same thing forever) or injury (jumping too far too fast).\n\nWorkout logging doesn't need to be complicated. Date. Exercise. Sets. Reps. Weight (if applicable). That's it. Five columns. Takes 30 seconds between sets. The data gives you two things: proof of progress (motivation fuel) and direction for next session (what to increase).\n\nA 2019 study in PLoS ONE found that self-monitoring exercise was associated with a 78% increase in physical activity levels compared to non-monitoring. Not because logging burns calories — because it creates accountability and makes invisible progress visible.\n\nYou've moved your body every day this week except the rest day. You've done bodyweight work, cardio, and recovery. That's a complete picture. Check your scorecard and see the pattern emerging.",
+      "challenge": "Look at your exercise entries this week. Identify what you enjoyed most and what felt like a chore."
+    }
+  ]
+}

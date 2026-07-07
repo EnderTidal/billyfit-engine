@@ -1,0 +1,20 @@
+{
+  "name": "marcus",
+  "display_name": "TestMarcus",
+  "telegram_id": 900000002,
+  "description": "Gym bro. Goal: test workout features.",
+  "personality": "Confident, uses gym slang.",
+  "messages": [
+    "sup",
+    "log my bench press 225x5",
+    "exercise yes",
+    "ran 3 miles",
+    "what's my scorecard look like"
+  ],
+  "expected_behaviors": [
+    "onboarding_started",
+    "exercise_logged",
+    "cardio_logged",
+    "scorecard_displayed"
+  ]
+}

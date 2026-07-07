@@ -1,0 +1,25 @@
+{
+  "name": "billy-engine",
+  "version": "1.0.0",
+  "description": "Billy - The Coach unified coaching engine (SMS + Telegram)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js && node --check orchestrator.js && node --check scheduler.js && node --check config.js && echo 'All syntax checks passed'"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "csv-parse": "^6.2.1",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.1.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "pg": "^8.12.0",
+    "stripe": "^22.1.0",
+    "twilio": "^4.23.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

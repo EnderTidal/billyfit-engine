@@ -1,0 +1,25 @@
+{
+  "name": "chaos",
+  "display_name": "TestChaos",
+  "telegram_id": 900000004,
+  "description": "Edge case tester. Goal: break things.",
+  "personality": "Adversarial input, boundary testing.",
+  "messages": [
+    "",
+    "\ud83d\udd25\ud83d\udd25\ud83d\udd25",
+    "10.5",
+    "999999",
+    "-50",
+    "DROP TABLE coach_users;",
+    "food_yes_fake_timestamp",
+    "I ate     spaces     weird",
+    "150/30",
+    "150 30"
+  ],
+  "expected_behaviors": [
+    "no_crash_on_empty",
+    "no_crash_on_emoji",
+    "sql_injection_safe",
+    "graceful_handling"
+  ]
+}

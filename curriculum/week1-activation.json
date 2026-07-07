@@ -1,0 +1,93 @@
+{
+  "week": 1,
+  "pillar": "activation",
+  "title": "Your First Week: One Pillar Per Day",
+  "days": [
+    {
+      "day": 1,
+      "title": "Sleep \u2014 Set the Stage",
+      "pillar": "sleep",
+      "identity": "You're becoming someone who designs their environment for rest.",
+      "lesson": "Tonight's mission: make your bedroom cool (65-68\u00b0F) and dark. Block any light, put your phone in another room. That's it.\n\nOne study showed a cool room improves sleep onset by 20+ minutes. Your body needs two signals: darkness and cool temperature.\n\nDo this tonight and tell Billy how you slept tomorrow.",
+      "action": "Make your room cool and dark tonight. Phone in another room.",
+      "challenge": "Tomorrow morning, tell Billy: better, worse, or the same?",
+      "interactive_buttons": [
+        {"text": "I'll do it tonight \u2705", "callback_data": "curriculum_ack_1_1"},
+        {"text": "Remind me at bedtime \ud83d\udd14", "callback_data": "curriculum_remind_1_1"}
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Food \u2014 Log Everything Today",
+      "pillar": "food",
+      "identity": "You're becoming someone who pays attention to what they eat.",
+      "lesson": "People who track food consistently lose TWICE as much weight. Not because tracking is magic \u2014 because awareness changes behavior.\n\nToday's mission: log every meal. Text it, photo it, or screenshot from another app. Billy reads all three.\n\nTry it right now \u2014 what did you eat for breakfast?",
+      "action": "Log every meal today. Photos, text, or screenshots all work.",
+      "challenge": "Hit 3+ food logs today. Not perfect \u2014 just honest.",
+      "interactive_buttons": [
+        {"text": "\ud83d\udcf8 Log my breakfast now", "callback_data": "curriculum_action_food"},
+        {"text": "I'll start at lunch", "callback_data": "curriculum_ack_1_2"}
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Exercise \u2014 Just Move",
+      "pillar": "exercise",
+      "identity": "You're becoming someone who moves their body daily.",
+      "lesson": "A 10-minute walk after dinner improves sleep onset by 30 minutes. Not a gym session. A walk.\n\nYour body's thermostat rises during movement, then drops 60-90 min later \u2014 triggering drowsiness. You're hacking biology with your feet.\n\nToday: walk 10 minutes. That's the prescription.",
+      "action": "Walk for 10 minutes today. After a meal is ideal.",
+      "challenge": "Text Billy after your walk. What did you notice outside?",
+      "interactive_buttons": [
+        {"text": "\ud83c\udfcb\ufe0f Log exercise now", "callback_data": "curriculum_action_exercise"},
+        {"text": "I'll walk after dinner", "callback_data": "curriculum_ack_1_3"}
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Journal \u2014 Dump Your Brain",
+      "pillar": "journal",
+      "identity": "You're becoming someone who processes the day instead of carrying it to bed.",
+      "lesson": "Racing thoughts at 11 PM? That's an unprocessed-day problem. Writing a to-do list before bed helps you fall asleep 9 minutes faster.\n\nYour brain treats unfinished business like open browser tabs. Writing them down closes the tab.\n\n2 minutes. Text Billy or scribble on paper. Stream of consciousness, no editing.",
+      "action": "Brain dump before bed tonight. Text it to Billy or write it down.",
+      "challenge": "Send Billy your brain dump tonight. Raw and unfiltered.",
+      "interactive_buttons": [
+        {"text": "\u270d\ufe0f Journal now", "callback_data": "curriculum_action_journal"},
+        {"text": "I'll do it before bed", "callback_data": "curriculum_ack_1_4"}
+      ]
+    },
+    {
+      "day": 5,
+      "title": "Religious Meditation + Mindfulness \u2014 Be Still",
+      "pillar": "mindfulness",
+      "identity": "You're becoming someone who creates space for stillness.",
+      "lesson": "2 minutes of breathing: inhale 4, hold 4, exhale 6. The extended exhale activates your rest-and-digest system \u2014 a manual override for stress.\n\nThis can be prayer, reading, sitting outside, or structured meditation. You pick what fits.\n\nTry it right now \u2014 2 minutes. Use the Meditate tab in your dashboard or just close your eyes.",
+      "action": "2 minutes of intentional stillness today. Breathing, reading, or prayer.",
+      "challenge": "Try the breathing exercise. Tell Billy: how do you feel after?",
+      "interactive_buttons": [
+        {"text": "\ud83e\uddd8 Open Meditate", "callback_data": "curriculum_action_meditate"},
+        {"text": "I'll do it tonight", "callback_data": "curriculum_ack_1_5"}
+      ]
+    },
+    {
+      "day": 6,
+      "title": "Week 1 Quiz: Did It Stick?",
+      "pillar": "quiz",
+      "identity": "You're becoming someone who retains what they learn.",
+      "lesson": "Five days. Five pillars. Let's see what stuck.\n\nThis isn't a test \u2014 it's reinforcement. The questions are about what you DID this week, not what you read.",
+      "action": "Answer 5 quick questions.",
+      "challenge": "Get at least 4 out of 5.",
+      "interactive_buttons": [
+        {"text": "\ud83e\udde0 Start Quiz", "callback_data": "quiz_start_1"}
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Your First Scorecard",
+      "pillar": "review",
+      "identity": "You're becoming someone who tracks, adjusts, and builds.",
+      "lesson": "One week done. Here's what happened:\n\nBilly's pulling your actual data \u2014 sleep, food, exercise, journal, religious meditation. This isn't a template. This is YOUR pattern from a real week.\n\nWhich day's action had the biggest impact? That's your lever for Week 2.\n\nMost people quit health programs within 2 weeks. You just survived the hardest part: starting. Week 2 goes deeper into food. See you tomorrow.",
+      "action": "Review your scorecard. Notice the pattern.",
+      "challenge": "Tell Billy: which day this week felt easiest? Which was hardest?"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "week": 2,
+  "pillar": "food",
+  "title": "Food: Fuel the Machine, Not the Feelings",
+  "days": [
+    {
+      "day": 1,
+      "title": "CICO: The Only Math That Matters",
+      "action": "Calculate your maintenance calories using Billy's TDEE formula and log everything you eat today.",
+      "lesson": "Every diet that works — keto, vegan, carnivore, intermittent fasting — works because of one thing: calories in vs calories out. CICO. The laws of thermodynamics don't care about your macros.\n\nA 2014 meta-analysis in JAMA found no significant difference between named diets when calories were matched. Atkins, Zone, Ornish — same weight loss when energy balance was equal. The diet that works is the one you actually follow.\n\nThis doesn't mean all calories are equal for HEALTH — 200 calories of chicken and 200 calories of candy hit your body very differently. But for pure weight change, energy balance is king. Today we start tracking yours.",
+      "challenge": "Log every single thing you eat today — drinks included. No skipping the handful of chips."
+    },
+    {
+      "day": 2,
+      "title": "Protein Priority: The One Macro That Matters Most",
+      "action": "Hit 0.7g of protein per pound of bodyweight today. Track it.",
+      "lesson": "If you only track one macro, make it protein. Here's why: protein has a thermic effect of 20-30%, meaning your body burns nearly a third of protein calories just digesting them. Carbs burn 5-10%. Fat burns 0-3% (Westerterp, Br J Nutr, 2004).\n\nProtein also preserves muscle during a caloric deficit. Lose weight without enough protein and you're losing muscle along with fat — which tanks your metabolism and makes you skinny-fat. A study in Am J Clin Nutr (2016) showed high-protein dieters lost 27% more fat and gained lean mass even in a deficit.\n\nAim for 0.7-1g per pound of bodyweight. For most people, that means doubling what they currently eat. Chicken, fish, Greek yogurt, whey protein, eggs — pick your weapons.",
+      "challenge": "Calculate your protein target (bodyweight x 0.7) and hit it today. Tell Billy your total tonight."
+    },
+    {
+      "day": 3,
+      "title": "Meal Timing: When You Eat (Mostly) Doesn't Matter",
+      "action": "Eat on YOUR preferred schedule today and notice when you feel best.",
+      "lesson": "Breakfast is not the most important meal of the day. That slogan was invented by cereal companies in 1944. The actual research? A 2019 BMJ meta-analysis found no evidence that eating breakfast promotes weight loss or that skipping it causes weight gain.\n\nIntermittent fasting works — but not because of some magical fasting window. It works because restricting when you eat often restricts how much you eat. If IF fits your life, do it. If you prefer 3 meals and 2 snacks, do that. Total daily intake is what moves the needle.\n\nThe one timing trick that IS backed by research: eating more of your calories earlier in the day may improve insulin sensitivity and satiety (Obesity, 2013). But the effect is modest compared to just hitting your calorie target, period.",
+      "challenge": "Eat on whatever schedule feels natural today. Log the times alongside your food and note your energy levels."
+    },
+    {
+      "day": 4,
+      "title": "Hydration: The Silent Performance Multiplier",
+      "action": "Drink half your bodyweight in ounces of water today. Track it.",
+      "lesson": "A 2% drop in hydration reduces cognitive performance by 12% and physical output by up to 25% (Popkin et al., Nutr Rev, 2010). Most people walk around at 1-3% dehydrated and call it \"being tired.\"\n\nWater also directly impacts fat metabolism. Your kidneys need adequate water to function — when they can't keep up, your liver picks up the slack, which means it's doing kidney work instead of metabolizing fat. Dehydration literally slows fat burning.\n\nThe old \"8 glasses a day\" rule is a rough average that works for a 130-lb person. Better formula: half your bodyweight in ounces. 200 lbs = 100 oz. Add 16 oz for every hour of exercise. Coffee counts partially, but straight water is king.",
+      "challenge": "Fill a water bottle with your daily target. Finish it by bedtime. Tell Billy how many ounces you hit."
+    },
+    {
+      "day": 5,
+      "title": "Reading Labels: Stop Being a Sucker",
+      "action": "Read the nutrition label on 3 things you eat today. Check serving size first.",
+      "lesson": "Food companies are legally allowed to lie to you — sort of. A \"zero calorie\" spray can have 4.9 calories per spray and still say zero. Serving sizes are set to make numbers look small. That bag of chips? 2.5 servings. That innocent-looking muffin? 560 calories.\n\nThe nutrition label hierarchy: check serving size FIRST. Then calories. Then protein. Then fiber. Ignore the front of the package entirely — \"natural,\" \"wholesome,\" and \"lightly sweetened\" mean nothing legally. The ingredients list is sorted by weight, so if sugar (or its 60+ aliases) appears in the first three ingredients, put it back.\n\nThis isn't about being obsessive. It's about not being conned. Once you can read a label in 5 seconds, you'll never accidentally eat 800 calories of \"healthy\" granola again.",
+      "challenge": "Check the nutrition label on 3 things you eat today. Text Billy the one that surprised you most."
+    },
+    {
+      "day": 6,
+      "title": "Eating Out Without Blowing It",
+      "action": "If you eat out today, estimate calories BEFORE ordering. If not, plan a hypothetical restaurant meal.",
+      "lesson": "Restaurant meals average 1,200 calories. Some entrees hit 2,000+. A Cheesecake Factory pasta can clear 2,300 calories — that's more than some people's entire daily budget in one plate.\n\nYou don't need to avoid restaurants. You need a system. First: check the menu online before you go. Most chains post nutrition info. Second: protein + vegetables first, starches optional. Third: the \"halve it\" rule — eat half, box the rest. You'll barely notice the difference in fullness 20 minutes later.\n\nSocial eating is part of life. The goal isn't to become the person who brings a food scale to Olive Garden. It's to make an informed choice instead of a blind one. You can enjoy a meal out AND stay on track — those aren't opposites.",
+      "challenge": "Look up the nutrition info for your favorite restaurant. Find a meal under 700 calories that you'd actually enjoy."
+    },
+    {
+      "day": 7,
+      "title": "Building Food Awareness: The Skill That Lasts",
+      "action": "No new action today. Review your food logs from this week with Billy.",
+      "lesson": "You've spent a week paying attention to food. Not dieting — noticing. That distinction matters.\n\nA 2019 study in Obesity found that people who logged food consistently lost 3x more weight than non-loggers, regardless of diet type. The act of tracking itself changes behavior. You eat less candy when you have to write it down. You grab more protein when you can see your numbers.\n\nThe goal was never to make you a calorie-counting robot for life. It's to build the skill of food awareness — knowing roughly what's in what you eat, so you can make informed calls without a spreadsheet. After a few months of tracking, most people can estimate within 10-15%. That's the real win.\n\nCheck your scorecard. See where the gaps are. Next week we move.",
+      "challenge": "Review your food logs from this week. Identify one pattern you want to keep and one you want to change."
+    }
+  ]
+}

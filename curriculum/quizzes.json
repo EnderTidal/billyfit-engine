@@ -1,0 +1,417 @@
+{
+  "1": {
+    "pillar": "sleep",
+    "title": "Week 1: Did Sleep Stick?",
+    "questions": [
+      {
+        "id": 1,
+        "day_ref": 1,
+        "question": "What temperature range should your bedroom be for optimal sleep?",
+        "options": {
+          "A": "55-60 F (13-16 C)",
+          "B": "65-68 F (18-20 C)",
+          "C": "72-75 F (22-24 C)",
+          "D": "78-80 F (26-27 C)"
+        },
+        "answer": "B",
+        "explanation": "65-68 F (18-20 C) is the sweet spot. Cooling your core body temp triggers melatonin release."
+      },
+      {
+        "id": 2,
+        "day_ref": 2,
+        "question": "How long is caffeine's half-life?",
+        "options": {
+          "A": "1-2 hours",
+          "B": "3-4 hours",
+          "C": "5-6 hours",
+          "D": "8-10 hours"
+        },
+        "answer": "C",
+        "explanation": "Caffeine has a half-life of 5-6 hours. That 2 PM coffee is still 50% active at 8 PM."
+      },
+      {
+        "id": 3,
+        "day_ref": 3,
+        "question": "Why should you weigh yourself every morning?",
+        "options": {
+          "A": "To punish yourself",
+          "B": "To track the weekly average trend",
+          "C": "To hit a daily target",
+          "D": "Because Billy said so"
+        },
+        "answer": "B",
+        "explanation": "Daily numbers bounce around. The weekly average is the real signal. Data, not verdict."
+      },
+      {
+        "id": 4,
+        "day_ref": 4,
+        "question": "What happens when you score poorly on sleep?",
+        "options": {
+          "A": "Nothing \u2014 pillars are independent",
+          "B": "It cascades \u2014 food, exercise, everything else suffers",
+          "C": "Only exercise is affected",
+          "D": "It only matters if you're tracking"
+        },
+        "answer": "B",
+        "explanation": "Poor sleep increases caloric intake by 385 calories the next day. The cascade is real."
+      },
+      {
+        "id": 5,
+        "day_ref": 5,
+        "question": "What's the minimum exercise that improves sleep?",
+        "options": {
+          "A": "1 hour of weightlifting",
+          "B": "30 minutes of HIIT",
+          "C": "A 10-minute walk after dinner",
+          "D": "Nothing less than a full workout counts"
+        },
+        "answer": "C",
+        "explanation": "A 10-minute walk raises core temp. When it drops 60-90 min later, drowsiness kicks in."
+      }
+    ],
+    "weekly_review": [
+      {
+        "id": "W1",
+        "question": "Which pillar sits at the top of the Base 6 cascade?",
+        "options": {
+          "A": "Exercise",
+          "B": "Food",
+          "C": "Sleep",
+          "D": "Meditation"
+        },
+        "answer": "C",
+        "explanation": "Sleep is the first domino. When it falls, everything else follows."
+      },
+      {
+        "id": "W2",
+        "question": "What's more important than willpower according to Week 1?",
+        "options": {
+          "A": "Motivation",
+          "B": "Goals",
+          "C": "Systems and environment design",
+          "D": "Discipline"
+        },
+        "answer": "C",
+        "explanation": "Environment design beats willpower every time. The scale by the door, the phone in the kitchen \u2014 cues you built, not grit you summoned."
+      },
+      {
+        "id": "W3",
+        "question": "What should you do when your weight jumps 2 lbs overnight?",
+        "options": {
+          "A": "Skip meals to compensate",
+          "B": "Recognize it's water/cortisol, not fat",
+          "C": "Exercise harder",
+          "D": "Weigh yourself less often"
+        },
+        "answer": "B",
+        "explanation": "Overnight jumps are water retention and cortisol, not fat gain. The weekly average is the real signal."
+      }
+    ]
+  },
+  "2": {
+    "pillar": "food",
+    "title": "Week 2: Nutrition Fundamentals Quiz",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Which matters more for weight loss?",
+        "options": {
+          "A": "Exercise amount",
+          "B": "Meal timing",
+          "C": "Calorie deficit",
+          "D": "Supplement stack"
+        },
+        "answer": "C",
+        "explanation": "Calorie deficit is king. You can't out-exercise a bad diet. Exercise is for health and muscle \u2014 the deficit drives fat loss."
+      },
+      {
+        "id": 2,
+        "question": "How much protein per pound of bodyweight should you target for fat loss?",
+        "options": {
+          "A": "0.3-0.5g",
+          "B": "0.5-0.7g",
+          "C": "0.7-1.0g",
+          "D": "1.5-2.0g"
+        },
+        "answer": "C",
+        "explanation": "0.7-1.0g per pound is the research-backed sweet spot for preserving muscle while losing fat. Less than that and you risk losing the tissue that keeps your metabolism alive."
+      },
+      {
+        "id": 3,
+        "question": "Sleep-deprived people eat how many extra calories per day?",
+        "options": {
+          "A": "150",
+          "B": "250",
+          "C": "385",
+          "D": "500+"
+        },
+        "answer": "C",
+        "explanation": "385 extra calories, mostly from high-carb, high-fat snacks. That's a whole extra meal driven by hormones, not willpower. Sleep is the upstream fix for food discipline."
+      },
+      {
+        "id": 4,
+        "question": "The most reliable way to track food intake is:",
+        "options": {
+          "A": "Eyeball portions",
+          "B": "Skip meals to simplify",
+          "C": "Log what you eat as you eat it",
+          "D": "Only count dinner"
+        },
+        "answer": "C",
+        "explanation": "Real-time logging beats everything. Memory-based recall underestimates intake by 30-50%. Log it when you eat it \u2014 that's the only honest data."
+      }
+    ]
+  },
+  "3": {
+    "pillar": "exercise",
+    "title": "Week 3: Movement Science Quiz",
+    "questions": [
+      {
+        "id": 1,
+        "question": "NEAT can vary by how many calories per day between two same-sized people?",
+        "options": {
+          "A": "500",
+          "B": "1,000",
+          "C": "2,000",
+          "D": "3,000"
+        },
+        "answer": "C",
+        "explanation": "Up to 2,000 calories per day difference \u2014 just from walking, standing, and fidgeting. That dwarfs any gym session."
+      },
+      {
+        "id": 2,
+        "question": "What's the hierarchy of exercise effectiveness?",
+        "options": {
+          "A": "HIIT > Weights > Cardio > Walking",
+          "B": "The exercise you do regularly > the theoretically optimal one you skip",
+          "C": "Heavy lifting > everything else",
+          "D": "Morning workouts > evening workouts"
+        },
+        "answer": "B",
+        "explanation": "The best exercise is the one you actually show up for. Consistency always beats intensity."
+      },
+      {
+        "id": 3,
+        "question": "Why does resistance training earn 'special status' during fat loss?",
+        "options": {
+          "A": "Burns more calories than cardio",
+          "B": "Signals body to keep muscle in a deficit",
+          "C": "Boosts testosterone permanently",
+          "D": "Eliminates need for a calorie deficit"
+        },
+        "answer": "B",
+        "explanation": "Resistance training sends the signal: 'We still need this muscle.' Without it, your body in a deficit will happily burn muscle for fuel."
+      },
+      {
+        "id": 4,
+        "question": "A 10-min walk after dinner improves sleep onset by up to:",
+        "options": {
+          "A": "5 minutes",
+          "B": "15 minutes",
+          "C": "30 minutes",
+          "D": "It doesn't affect sleep"
+        },
+        "answer": "C",
+        "explanation": "Up to 30 minutes faster sleep onset. The post-exercise temperature drop 60-90 minutes later triggers drowsiness. Free sleep hack."
+      }
+    ]
+  },
+  "4": {
+    "pillar": "journal",
+    "title": "Week 4: Journaling & Self-Awareness Quiz",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Self-monitoring is the strongest behavioral predictor of:",
+        "options": {
+          "A": "Motivation",
+          "B": "Weight loss",
+          "C": "Gym attendance",
+          "D": "Sleep quality"
+        },
+        "answer": "B",
+        "explanation": "Self-monitoring \u2014 tracking food, movement, and weight \u2014 is the #1 predictor of weight loss across dozens of studies. You can't manage what you don't measure."
+      },
+      {
+        "id": 2,
+        "question": "What does the '2-Minute Journal' include?",
+        "options": {
+          "A": "Morning pages and affirmations",
+          "B": "Yesterday's win, today's intention, honest check-in",
+          "C": "Detailed food diary with macros",
+          "D": "5-page stream of consciousness"
+        },
+        "answer": "B",
+        "explanation": "Yesterday's win (30 sec), today's intention (30 sec), honest check-in with scores (60 sec). Simple enough you can't skip it."
+      },
+      {
+        "id": 3,
+        "question": "Cravings typically peak and pass in how long?",
+        "options": {
+          "A": "2-5 minutes",
+          "B": "15-20 minutes",
+          "C": "45-60 minutes",
+          "D": "2-3 hours"
+        },
+        "answer": "B",
+        "explanation": "15-20 minutes. Every craving has a shelf life. Writing 'I want ___ because I feel ___' before eating buys you time for it to pass."
+      },
+      {
+        "id": 4,
+        "question": "Employees who spent 15 minutes reflecting daily performed how much better?",
+        "options": {
+          "A": "5% better",
+          "B": "12% better",
+          "C": "23% better",
+          "D": "40% better"
+        },
+        "answer": "C",
+        "explanation": "23% better performance from reflection alone (Harvard Business School). Not extra practice \u2014 just thinking about what happened."
+      },
+      {
+        "id": 5,
+        "question": "In the Base 6 cascade, the journal serves as the:",
+        "options": {
+          "A": "Foundation",
+          "B": "Fuel",
+          "C": "Engine",
+          "D": "Dashboard"
+        },
+        "answer": "D",
+        "explanation": "Sleep is the foundation, food is fuel, exercise is the engine \u2014 the journal is where you actually SEE how it's all running."
+      }
+    ]
+  },
+  "5": {
+    "pillar": "quiet_time",
+    "title": "Week 5: Religious Meditation & Stillness Quiz",
+    "questions": [
+      {
+        "id": 1,
+        "question": "A 2019 JAMA study found that strong sense of purpose was associated with:",
+        "options": {
+          "A": "5% more exercise",
+          "B": "Better social media usage",
+          "C": "Significantly lower all-cause mortality over 5 years",
+          "D": "25% more sleep"
+        },
+        "answer": "C",
+        "explanation": "Significantly lower all-cause mortality among 7,000 adults tracked over 5 years. Purpose is a health intervention, not a luxury."
+      },
+      {
+        "id": 2,
+        "question": "20 minutes in a natural setting reduces cortisol by:",
+        "options": {
+          "A": "2%",
+          "B": "5%",
+          "C": "12.4%",
+          "D": "25%"
+        },
+        "answer": "C",
+        "explanation": "12.4% cortisol reduction from just 20 minutes in nature. Lower cortisol means better sleep tonight and fewer cravings tomorrow."
+      },
+      {
+        "id": 3,
+        "question": "Boredom activates the brain's default mode network. What does that do?",
+        "options": {
+          "A": "Makes you sleepy",
+          "B": "Triggers creativity, self-reflection, and long-term planning",
+          "C": "Increases anxiety",
+          "D": "Nothing useful"
+        },
+        "answer": "B",
+        "explanation": "The DMN is where your best ideas come from. Constant stimulation suppresses it. Boredom is the launchpad for creativity."
+      },
+      {
+        "id": 4,
+        "question": "A one-week social media break was found to:",
+        "options": {
+          "A": "Have no measurable effect",
+          "B": "Significantly reduce anxiety and depression",
+          "C": "Increase loneliness",
+          "D": "Only help extroverts"
+        },
+        "answer": "B",
+        "explanation": "Significant reductions in anxiety and depression, with effects lasting beyond the break. Your brain resets when you remove the constant stimulation."
+      },
+      {
+        "id": 5,
+        "question": "In the Base 6, religious meditation serves as the:",
+        "options": {
+          "A": "Foundation",
+          "B": "Fuel",
+          "C": "Compass \u2014 it points you toward your why",
+          "D": "Engine"
+        },
+        "answer": "C",
+        "explanation": "Sleep is the foundation, food is fuel, exercise is the engine, journal is the dashboard, religious meditation is the compass. It helps you remember WHERE you're driving."
+      }
+    ]
+  },
+  "6": {
+    "pillar": "meditation",
+    "title": "Week 6: Meditation & The Full System Quiz",
+    "questions": [
+      {
+        "id": 1,
+        "question": "Mindfulness interventions produce about how many pounds of weight loss without dieting?",
+        "options": {
+          "A": "2",
+          "B": "7",
+          "C": "15",
+          "D": "25"
+        },
+        "answer": "B",
+        "explanation": "About 7 pounds \u2014 without a single diet change. Meditation breaks the stress-eating cycle at the neural level."
+      },
+      {
+        "id": 2,
+        "question": "What is urge surfing?",
+        "options": {
+          "A": "Exercising to distract yourself",
+          "B": "Eating smaller portions of the craved food",
+          "C": "Observing a craving without acting on it, letting it peak and pass",
+          "D": "Replacing junk food with healthy alternatives"
+        },
+        "answer": "C",
+        "explanation": "You don't fight the wave \u2014 you ride it. Notice the craving, breathe, watch it rise, peak, and pass. Cravings are visitors, not commands."
+      },
+      {
+        "id": 3,
+        "question": "Why does 4-7-8 breathing help you fall asleep?",
+        "options": {
+          "A": "It bores you",
+          "B": "The extended exhale stimulates the vagus nerve and lowers heart rate",
+          "C": "It blocks thoughts",
+          "D": "It only works with medication"
+        },
+        "answer": "B",
+        "explanation": "The exhale (8 sec) is twice the inhale (4 sec), aggressively activating the parasympathetic nervous system via the vagus nerve. Meditation feeds directly back into sleep."
+      },
+      {
+        "id": 4,
+        "question": "What's the difference between a diet and what you've built over 6 weeks?",
+        "options": {
+          "A": "A diet is faster",
+          "B": "A diet is more effective",
+          "C": "You built a system \u2014 diets end, systems persist",
+          "D": "No meaningful difference"
+        },
+        "answer": "C",
+        "explanation": "Diets have an end date. Systems don't. You've built an operating system for your body. The cascade is now a circle \u2014 meditation feeds back into sleep."
+      },
+      {
+        "id": 5,
+        "question": "The Base 6 cascade is actually a:",
+        "options": {
+          "A": "Ladder you climb and finish",
+          "B": "Circle \u2014 each pillar feeds the next, and meditation loops back to sleep",
+          "C": "Pyramid with meditation at the top",
+          "D": "Linear sequence you repeat"
+        },
+        "answer": "B",
+        "explanation": "Meditation -> better sleep -> better food -> more energy -> clearer journaling -> deeper religious meditation -> stronger meditation. The cascade is now a circle. You're running the full system."
+      }
+    ]
+  }
+}

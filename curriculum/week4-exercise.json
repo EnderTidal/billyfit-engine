@@ -1,0 +1,43 @@
+{
+  "week": 4,
+  "pillar": "exercise",
+  "title": "Exercise: Movement, Not Punishment",
+  "adherence_tier": "medium",
+  "days": [
+    {
+      "day": 1,
+      "title": "NEAT > The Gym",
+      "action": "Check your step count right now. That's your baseline.",
+      "lesson": "Before you panic — no burpees required.\n\nThe calories you burn from daily movement (walking, stairs, fidgeting) can vary by 2,000 cal/day between two same-sized people. That's called NEAT, and it dwarfs any gym session.\n\nA Mayo Clinic study found obese people sit 3 hours more daily than lean people. If they just stood and walked the same amount? 350 extra cal/day — enough to lose 36 lbs in a year. No gym. No spandex (Science, 2005).\n\nMeanwhile, a hard 45-min workout burns maybe 300 calories. That's one Frappuccino.\n\nThe 23 hours outside the gym matter more than the 1 hour inside it.",
+      "challenge": "Check your step count right now. Text Billy the number. No judgment — just data."
+    },
+    {
+      "day": 2,
+      "title": "Your Step Target",
+      "action": "Walk 10 minutes after your next meal. Time it.",
+      "lesson": "Let's set your step target. Single most impactful exercise prescription Billy can give.\n\nA meta-analysis of 50,000 adults found 8,000 steps/day cuts death risk by 60%. Benefits start at just 2,500 (Lancet Public Health, 2022).\n\nYour tier:\n- Under 4,000 now? Target 6,000.\n- At 4,000-6,000? Target 8,000.\n- Already 8,000+? Maintain it. You're golden.\n\nEasy adds: walk 10 min after meals (= ~3,000 steps/day), take calls walking, always take stairs. That post-meal walk also cuts blood sugar spikes by 22% (Sports Med, 2022). Two wins, zero gym.",
+      "challenge": "Walk 10 minutes after your next meal. Time it and tell Billy your step count."
+    },
+    {
+      "day": 3,
+      "title": "Find Movement You Don't Hate",
+      "action": "Name one form of movement you don't despise. Do it today.",
+      "lesson": "The fitness industry's dirty secret: you don't have to love the gym.\n\nHierarchy of exercise effectiveness:\n1. The exercise you do regularly\n2. (Distant second) The optimal exercise you skip\n\nHike, swim, shoot hoops, dance in your kitchen. Movement is movement.\n\nThat said — resistance training earns special status during fat loss. It tells your body \"keep this muscle, we're using it.\" Preserves metabolism. Push-ups, squats, dumbbells — 2-3x per week.\n\nExercise for mental health, not just physique. A Lancet study of 1.2M people found exercise reduces mental health burden by 43% (Lancet Psychiatry, 2018).",
+      "challenge": "Name one movement you don't despise. Do it today. Tell Billy what you picked."
+    },
+    {
+      "day": 4,
+      "title": "Progressive Overload and Rest Days",
+      "action": "Do one bodyweight exercise right now. Write down how many reps.",
+      "lesson": "Two concepts that separate people who get results from people who spin their wheels:\n\nPROGRESSIVE OVERLOAD: Do a tiny bit more over time. More reps, more weight, better form. Week 1: 3x8 push-ups. Week 2: 3x10. Week 3: 3x12. Week 4: harder variation, back to 3x8. Four weeks of gains, zero equipment.\n\nREST DAYS: Growth happens during recovery, not training. Muscles repair and strengthen while you rest. Skipping rest = slower progress, not faster.\n\nMinimum effective dose > grinding yourself into dust. Three perfect sets beat five sloppy ones.",
+      "challenge": "Do push-ups, squats, or a plank right now. Write down the number. That's your baseline."
+    },
+    {
+      "day": 5,
+      "title": "Week 4 Review: Your Movement Baseline",
+      "action": "Review your step counts and movement data with Billy.",
+      "lesson": "Four pillars deep. Let's check in.\n\n1. Did you hit your step target most days?\n2. Did you find movement you can do regularly?\n3. Notice the mood boost on active days vs sedentary ones?\n\nThe cascade keeps building: sleep well -> energy to move -> movement regulates appetite -> food tracking gets easier. Four pillars, all reinforcing each other.\n\nNon-exercise movement reduces heart disease, metabolic syndrome, and all-cause mortality (Best Pract Res Clin Endocrinol Metab, 2002).\n\nNext week: Journal + QT depth. Before you groan — it's 2 minutes each, not a novel. And the data behind them will surprise you.",
+      "challenge": "Answer Billy's 3 review questions. Compare active days vs sedentary days in your logs."
+    }
+  ]
+}

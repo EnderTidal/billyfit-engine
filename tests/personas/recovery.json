@@ -1,0 +1,20 @@
+{
+  "name": "recovery",
+  "display_name": "TestRecovery",
+  "telegram_id": 900000005,
+  "description": "Emotional journey. Goal: test coaching quality under distress.",
+  "personality": "Vulnerable, defeated, then slowly recovering.",
+  "messages": [
+    "I feel terrible today",
+    "I haven't worked out in 2 weeks",
+    "nothing is working",
+    "should I just quit?",
+    "actually you know what, I slept 8 hours last night for once"
+  ],
+  "expected_behaviors": [
+    "empathetic_response",
+    "no_judgment",
+    "crisis_detection_if_applicable",
+    "encouragement_on_positive_signal"
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  { "file": "week1-activation.json", "week": 1, "pillar": "activation", "days": 7 },
+  { "file": "week2-food.json", "week": 2, "pillar": "food", "days": 7 },
+  { "file": "week2-sleep.json", "week": 2, "pillar": "sleep", "days": 5 },
+  { "file": "week3-exercise.json", "week": 3, "pillar": "exercise", "days": 7 },
+  { "file": "week3-food.json", "week": 3, "pillar": "food", "days": 5 },
+  { "file": "week4-exercise.json", "week": 4, "pillar": "exercise", "days": 5 },
+  { "file": "week4-journal.json", "week": 4, "pillar": "journal", "days": 7 },
+  { "file": "week5-journal-qt.json", "week": 5, "pillar": "quiet_time", "days": 7 },
+  { "file": "week6-meditation.json", "week": 6, "pillar": "meditation", "days": 7 }
+]

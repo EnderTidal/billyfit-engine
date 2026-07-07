@@ -1,0 +1,43 @@
+{
+  "week": 2,
+  "pillar": "sleep",
+  "title": "Sleep: The Foundation Everything Else Stands On",
+  "adherence_tier": "medium",
+  "days": [
+    {
+      "day": 1,
+      "title": "Why Sleep Is Pillar #1",
+      "action": "Log your sleep hours from last night in your Base 6 check-in.",
+      "lesson": "We're going deep on sleep this week because it controls EVERYTHING downstream.\n\nWhen you sleep under 7 hours, ghrelin (hunger hormone) spikes and leptin (fullness hormone) tanks. You eat 300-400 extra calories the next day without realizing it. That's not weak willpower — that's biology mugging you (Am J Clin Nutr, 2010).\n\nRemember the cascade from activation week? Sleep is link #1. Break it and food, exercise, mood — all of them suffer. Fix it and they all get easier.\n\nToday, just notice. Check your energy at 3 PM. If you're reaching for sugar, that's yesterday's sleep talking.",
+      "challenge": "Log your sleep hours and note your 3 PM energy level. Sugar craving? Tell Billy."
+    },
+    {
+      "day": 2,
+      "title": "Your Sleep Environment Checklist",
+      "action": "Fix ONE thing about your sleep environment tonight.",
+      "lesson": "Three things to audit — fix at least ONE tonight:\n\n1. DARK: Even small light suppresses melatonin by 50%. Blackout curtains or sleep mask. Tonight. (J Clin Endocrinol Metab, 2011)\n\n2. COOL: 65-68F is the sweet spot. Your body needs to drop core temp to enter deep sleep. Warm room = shallow sleep.\n\n3. SCREENS OFF: Blue light wrecks melatonin for 90 minutes after exposure. No phone in bed. Yes, this means no TikTok scrolling. I'm a goat, not a miracle worker.\n\nPerfect sleep hygiene isn't the goal. Removing one stupid obstacle is.",
+      "challenge": "Pick ONE fix (dark, cool, or screens) and do it tonight. Tell Billy which one."
+    },
+    {
+      "day": 3,
+      "title": "Consistency Beats Duration",
+      "action": "Set a consistent bedtime for the rest of this week.",
+      "lesson": "A meta-analysis of 634,000 people found short sleepers have a 55% higher obesity risk (Sleep, 2008). Fifty-five percent.\n\nBut here's the part nobody says: CONSISTENCY matters as much as total hours. Sleeping at 10 PM Monday and 1 AM Tuesday is almost as bad as not sleeping enough. Your circadian rhythm needs predictability.\n\nYou wouldn't train chest Monday then skip to legs at 2 AM Saturday. Same logic applies to your internal clock.\n\nPick a bedtime. Same time every night, within a 30-minute window. Your body will start getting drowsy on cue within a week.",
+      "challenge": "Pick your bedtime for the rest of this week. Text Billy the time."
+    },
+    {
+      "day": 4,
+      "title": "What to Do When You Can't Sleep",
+      "action": "Try 4-7-8 breathing tonight — 3 rounds before bed.",
+      "lesson": "Some nights, sleep won't come. Here's what actually works (and what doesn't).\n\nDON'T: lie in bed staring at the ceiling, check the clock, scroll your phone, or use alcohol (it wrecks REM sleep even if it knocks you out).\n\nDO: Try 4-7-8 breathing — inhale 4 sec, hold 7, exhale 8. Three rounds. Activates your parasympathetic nervous system (Behav Res Ther, 2002).\n\nStill awake after 20 min? Get up. Read something boring in dim light. Come back when drowsy. This keeps the association bed = sleep, not bed = anxiety.\n\n90 seconds of breathing. That's the whole protocol.",
+      "challenge": "Try 4-7-8 breathing tonight — 3 rounds. Takes 90 seconds. Tell Billy how it went."
+    },
+    {
+      "day": 5,
+      "title": "Week 2 Review: Your Sleep Score",
+      "action": "Review your sleep data from this week with Billy.",
+      "lesson": "Week 2 done. Let's check the tape.\n\nThree questions:\n1. Did you keep a consistent bedtime most nights?\n2. Did you average 7+ hours?\n3. Did you notice bad sleep = worse food choices the next day?\n\nIf you spotted that connection — you just proved the Base 6 cascade with your own data. Sleep predicts food. Every single time.\n\nHabit research says 66 days to form a habit, not 21 (Eur J Soc Psychol, 2010). We're on week 2. The magic is in the mundane middle.\n\nNext week: Food depth. But now you know WHY food is hard on certain days. It's not discipline. It's sleep.",
+      "challenge": "Answer Billy's 3 review questions honestly. Check your weekly sleep average."
+    }
+  ]
+}

@@ -1,0 +1,1031 @@
+{
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Sleep + Foundations",
+      "days": [
+        {
+          "day": 1,
+          "title": "Sleep \u2014 Set the Stage",
+          "identity": "You're becoming someone who designs their environment for rest.",
+          "content": "Tonight's mission: make your bedroom cool (65-68\u00b0F) and dark. Block any light. Phone in another room.\n\nYou're not fixing your sleep with discipline. You're fixing your environment so discipline isn't needed. Ben Hardy calls this the #1 rule: environment always beats willpower.\n\nYour body needs two signals to fall asleep: darkness and a drop in core temperature. One change. One night. See what happens.",
+          "action": "Make your room cool and dark tonight. Phone in another room. When you walk into your bedroom, the environment should make sleep the default.",
+          "challenge": "Tomorrow morning, tell Billy: better, worse, or the same?",
+          "quiz": {
+            "question": "What temperature range should your bedroom be for optimal sleep?",
+            "options": [
+              "A) 55-60\u00b0F",
+              "B) 65-68\u00b0F",
+              "C) 72-75\u00b0F",
+              "D) 78-80\u00b0F"
+            ],
+            "correct": "B",
+            "explanation": "65-68\u00b0F is the sweet spot. Your body needs to cool down to initiate sleep."
+          },
+          "tigse_tags": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Sleep Hormones \u2014 Why Bad Sleep Makes You Hungry",
+          "identity": "You're becoming someone who understands the signals their body sends.",
+          "content": "Two hormones control hunger: ghrelin (makes you hungry) and leptin (tells you you're full). One night of bad sleep raises ghrelin by 28% and drops leptin significantly.\n\nThat mid-afternoon craving for chips? Probably not willpower failure. Probably a sleep problem wearing a food costume.\n\nFix the sleep, and the cravings get quieter on their own.",
+          "action": "Log your sleep with Billy this morning. Hours + quality rating.",
+          "challenge": "Notice your hunger cues today. Are they real hunger or fatigue?",
+          "quiz": {
+            "question": "What happens to ghrelin (the hunger hormone) after a bad night of sleep?",
+            "options": [
+              "A) It drops significantly",
+              "B) It stays the same",
+              "C) It increases by about 28%",
+              "D) It only changes after 3+ bad nights"
+            ],
+            "correct": "C",
+            "explanation": "One bad night raises ghrelin ~28%. Your body thinks it needs more fuel to compensate for less rest."
+          },
+          "tigse_tags": [
+            "G",
+            "S"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "TDEE \u2014 How Weight Loss Actually Works",
+          "identity": "You're becoming someone who understands the math, not the marketing.",
+          "content": "Weight loss comes down to energy balance. Your body burns a set number of calories daily (TDEE \u2014 Total Daily Energy Expenditure). Eat less than that, you lose weight. Eat more, you gain.\n\nYour TDEE has four components:\n\n\u2022 BMR (Basal Metabolic Rate) \u2014 calories your body burns just existing. Breathing, pumping blood, running your brain. This is 60-70% of your total burn. You can't control it much.\n\n\u2022 NEAT (Non-Exercise Activity Thermogenesis) \u2014 everything you burn outside the gym. Walking, fidgeting, taking stairs, standing at your desk. This is 15-30% of your burn and the biggest lever you can actually pull. This is why steps will matter when they unlock. NEAT is the lowest-stress, highest-recovery change you can make.\n\n\u2022 EAT (Exercise Activity Thermogenesis) \u2014 actual planned workouts. Only 5-10% of total burn for most people. Important, but not the main event.\n\n\u2022 TEF (Thermic Effect of Food) \u2014 energy your body uses to digest food. Protein costs the most to digest (20-30% of its calories), which is one reason high-protein diets work.\n\nRoughly 3,500 calories = 1 pound of fat. A 500 cal/day deficit = ~1 lb/week. No magic foods, no special timing. Just math.\n\nBilly calculates your TDEE from your stats. The deficit does the work.",
+          "action": "Check your calorie target in your Billy dashboard (https://billyfitcoach.com/dashboard). That number is your TDEE minus your deficit.",
+          "challenge": "Ask Billy: 'What's my TDEE?' \u2014 see the number behind your plan.",
+          "quiz": {
+            "question": "Approximately how many calories equal one pound of body fat?",
+            "options": [
+              "A) 1,500",
+              "B) 2,500",
+              "C) 3,500",
+              "D) 5,000"
+            ],
+            "correct": "C",
+            "explanation": "~3,500 calories = 1 lb of fat. A 500 cal/day deficit produces about 1 lb of loss per week."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Steps & NEAT \u2014 The Hidden Calorie Burner",
+          "identity": "You're becoming someone who moves throughout the day, not just at the gym.",
+          "content": "NEAT (Non-Exercise Activity Thermogenesis) is every calorie you burn outside of planned exercise. Walking, fidgeting, standing, taking stairs. It accounts for 15-30% of your total daily burn.\n\nThat's often MORE than a gym session. A 30-minute workout burns 200-300 cal. But 8,000 steps burns 300-400 cal spread across the day.\n\nWhy 7,000 steps specifically? At that activity level, your hunger and satiation hormones (leptin and ghrelin) calibrate properly. Below it, your body's feedback system is unreliable \u2014 you feel hungrier than you should, and fullness signals come late. Steps aren't exercise \u2014 they're metabolic calibration. They reset the hormonal thermostat that controls appetite.\n\nThis is backed by Pontzer's constrained energy model and Schoeller's appetite regulation research: your body has a threshold of daily movement below which hunger signals become dysregulated. Hit 7K steps and your brain gets accurate data about when you're actually hungry vs. when you're just under-moved.\n\nBilly is now tracking your steps. Small movements add up fast.",
+          "action": "Check your step count tonight. Aim for at least 6,000 today.",
+          "challenge": "Take a 10-minute walk after your next meal. Tell Billy your step count tonight.",
+          "quiz": {
+            "question": "What percentage of your daily calorie burn can NEAT (non-exercise movement) account for?",
+            "options": [
+              "A) 2-5%",
+              "B) 15-30%",
+              "C) 50-60%",
+              "D) 75%+"
+            ],
+            "correct": "B",
+            "explanation": "NEAT accounts for 15-30% of daily burn \u2014 often more than a gym session. Steps matter."
+          },
+          "tigse_tags": [
+            "S",
+            "E"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Protein \u2014 The Most Important Macronutrient",
+          "identity": "You're becoming someone who builds meals around protein first.",
+          "content": "Protein does three things no other macro does: it preserves muscle during fat loss, it burns more calories just being digested \u2014 your body uses 20-30% of protein calories just to process it, compared to only 5-10% for carbs (that's free calorie burn just from choosing the right food), and it keeps you full longer.\n\nTarget: 0.7-1g per pound of GOAL weight. We use goal weight, not current weight \u2014 if you're carrying extra body fat, your muscles don't need protein for that. Your goal weight is a practical proxy for lean mass. If your goal weight is 200 lbs, that's 140-200g daily. Sounds like a lot. It is. Start by adding protein to every meal.\n\nChicken, eggs, Greek yogurt, protein shakes \u2014 pick your weapons.",
+          "action": "Log your meals today and check your protein total tonight. How close did you get?",
+          "challenge": "Add a protein source to your next meal that you normally skip.",
+          "quiz": {
+            "question": "How much protein per pound of body weight should you aim for during fat loss?",
+            "options": [
+              "A) 0.2-0.4g",
+              "B) 0.5-0.6g",
+              "C) 0.7-1.0g",
+              "D) 1.5-2.0g"
+            ],
+            "correct": "C",
+            "explanation": "0.7-1.0g per pound of goal weight preserves muscle, boosts satiety, and increases thermic effect of food."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ],
+          "pj_intro": {
+            "title": "Introducing Perceived Joy",
+            "content": "Starting today, we will ask you one question at the end of each day: how did your fitness feel? Rate it 1-5. This is your Perceived Joy score. It tells us if the plan is working FOR you, not just ON you. If you are consistently below 3, the protocol needs adjusting -- not you. Your enjoyment is data, not a luxury.",
+            "tigse_tag": "inner_game"
+          }
+        },
+        {
+          "day": 6,
+          "title": "Why We Don't React to the Scale",
+          "identity": "You're becoming someone who trusts the process over the panic.",
+          "content": "Your weight can fluctuate 2-5 lbs in a single day from salt, carbs, water, and digestion. A single weigh-in is a data POINT, not a data TREND. That's why Billy has two modes: reactive mode (logging, nudges, just do the thing) and cognitive mode (your weekly review, where we actually analyze trends and make adjustments). During the week, your only job is to log and follow the system. Once a week, we'll sit down together and look at the real picture \u2014 averages, trends, how you're feeling. Reacting daily is an emotional rollercoaster. Reviewing weekly is strategic control.",
+          "action": "This week, log your weight daily but don't judge ANY single number. We'll review the trend together on your first weekly review.",
+          "challenge": "When you see the scale move up tomorrow, take a breath and remind yourself: one data point is not a trend.",
+          "quiz": {
+            "question": "Your weight goes up 2 lbs overnight. What should you do?",
+            "options": [
+              "A) Cut calories immediately",
+              "B) Skip breakfast to compensate",
+              "C) Log it and move on \u2014 we'll review the trend weekly",
+              "D) Weigh yourself again in an hour"
+            ],
+            "correct": "C",
+            "explanation": "Daily fluctuations are normal. Your weekly review is where real adjustments happen \u2014 not in the moment."
+          },
+          "tigse_tags": [
+            "inner_game",
+            "systems"
+          ]
+        },
+        {
+          "day": 7,
+          "title": "The Cascade \u2014 Why Sleep Comes First",
+          "identity": "You're becoming someone who sees the system, not just the symptoms.",
+          "content": "Here's why we started with sleep:\n\nBad sleep \u2192 elevated ghrelin \u2192 you eat more \u2192 low energy \u2192 you skip the gym \u2192 you feel guilty \u2192 you stress-eat \u2192 worse sleep. Downward spiral.\n\nGood sleep \u2192 balanced hormones \u2192 manageable appetite \u2192 energy to move \u2192 better mood \u2192 better choices \u2192 better sleep. Upward spiral.\n\nFix one thing, five things improve. That's not grinding \u2014 that's leverage. This is 10x thinking: find the one domino that knocks down the rest.",
+          "action": "Look at your sleep logs from this week. See a pattern forming?",
+          "challenge": "Tell Billy which night this week you slept best, and what was different.",
+          "quiz": {
+            "question": "Why does BillyFit start with sleep before food or exercise?",
+            "options": [
+              "A) It's the easiest habit",
+              "B) Sleep affects hormones that control hunger and energy",
+              "C) Exercise isn't important",
+              "D) Food tracking is too hard for beginners"
+            ],
+            "correct": "B",
+            "explanation": "Sleep regulates ghrelin, leptin, cortisol, and energy. Fix the foundation, and the other pillars are easier to build."
+          },
+          "tigse_tags": [
+            "G",
+            "T"
+          ]
+        },
+        {
+          "day": 8,
+          "title": "Week 1 \u2014 Your First Data",
+          "identity": "You're becoming someone who measures backward to see how far they've come.",
+          "content": "One week of data in the bank. Don't measure the gap between here and your goal. Measure the gap between here and where you started. That's what Ben Hardy calls 'measuring backward' \u2014 and it's how you stay motivated.\n\nLook how far you came this week, not how far you have to go. You changed your sleep environment, learned energy balance, started tracking steps and protein.\n\nNext week, Billy starts scoring your food. Same approach: one system at a time, data over guesswork.",
+          "action": "Review your first week's sleep data. Pick the one change that helped most.",
+          "challenge": "Tell Billy your best insight from Week 1. One sentence.",
+          "quiz": {
+            "question": "What's the biggest advantage of tracking data from Day 1?",
+            "options": [
+              "A) It makes you feel productive",
+              "B) It replaces guesswork with patterns you can act on",
+              "C) It impresses your friends",
+              "D) It's required for the program"
+            ],
+            "correct": "B",
+            "explanation": "Data shows patterns. Patterns show leverage points. That's how you make changes that actually stick."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "title": "Food Mastery",
+      "days": [
+        {
+          "day": 9,
+          "title": "Food Scoring \u2014 What a Good Day Looks Like",
+          "identity": "You're becoming someone who knows exactly where they stand with food.",
+          "content": "Billy now scores your food each day. Two targets: calories and protein. Hit both = great day. Hit one = decent. Miss both = data point, not failure.\n\nThe score isn't judgment. It's a mirror. Most people have no idea how much they actually eat until they start tracking. Studies show self-reported intake is off by 30-50%.\n\nLog honestly. The score does the rest.",
+          "action": "Log every meal today \u2014 photo, text, or screenshot. Check your food score tonight.",
+          "challenge": "Log at least 3 meals today. See what score you get.",
+          "quiz": {
+            "question": "By how much do most people underestimate their calorie intake?",
+            "options": [
+              "A) 5-10%",
+              "B) 15-20%",
+              "C) 30-50%",
+              "D) They overestimate"
+            ],
+            "correct": "C",
+            "explanation": "Research consistently shows people underestimate intake by 30-50%. Tracking eliminates the guesswork."
+          },
+          "tigse_tags": [
+            "S"
+          ]
+        },
+        {
+          "day": 10,
+          "title": "Portion Awareness \u2014 Seeing Real Sizes",
+          "identity": "You're becoming someone who designs their food environment for success.",
+          "content": "You don't need to weigh everything forever. But you do need to calibrate your eyes.\n\n4 oz of chicken = your palm. A cup of rice = your fist. A tablespoon of peanut butter = your thumb. A serving of cheese = four stacked dice.\n\nVOLUME FOODS \u2014 YOUR SECRET WEAPON:\nWhen you're hungry but low on calories, reach for high-satiety, low-calorie-density foods:\n\n\u2022 Potatoes \u2014 Holt Satiety Index score of 323 (highest ever measured, 7x more filling than a croissant). Boiled or baked, not fried.\n\u2022 Oats \u2014 slow-digesting, keeps you full 3-4 hours. 150 cal per bowl.\n\u2022 Eggs \u2014 70 cal each, high protein, extremely satiating.\n\u2022 Greek yogurt \u2014 100 cal per serving, 15-20g protein, thick and filling.\n\u2022 Watermelon \u2014 90% water, 46 cal per cup. Eat a huge bowl for almost nothing.\n\nThe concept is calorie density: 200 calories of boiled potato fills you up for 3 hours. 200 calories of chips lasts 20 minutes. Same energy, completely different satiety. You're not restricting \u2014 you're choosing smarter. (Source: Holt 1995 Satiety Index, Rolls Volumetrics research at Penn State.)\n\nTonight: go through your pantry. Remove the foods that sabotage you. You're not removing temptation \u2014 you're designing an environment where the right choice is the easy choice. Environment beats willpower every time.",
+          "action": "Measure one food item today with your hand. Then tonight, do a pantry sweep \u2014 remove or relocate foods that don't serve your goals.",
+          "challenge": "When you see your cleaned-up kitchen tomorrow, notice how much easier the right choice becomes.",
+          "quiz": {
+            "question": "A palm-sized portion of protein is approximately how many ounces?",
+            "options": [
+              "A) 2 oz",
+              "B) 4 oz",
+              "C) 8 oz",
+              "D) 12 oz"
+            ],
+            "correct": "B",
+            "explanation": "Your palm \u2248 4 oz of protein. Your fist \u2248 1 cup of carbs. Your thumb \u2248 1 tablespoon of fat."
+          },
+          "tigse_tags": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "day": 11,
+          "title": "The Protein Priority \u2014 Hitting Your Target",
+          "identity": "You're becoming someone who plans meals around protein, not around convenience.",
+          "content": "Most people eat 60-80g of protein daily. You need 140-200g. That gap doesn't close by accident.\n\nPractical ways to close it: eggs at breakfast (6g each), Greek yogurt as a snack (15-20g), chicken or fish at lunch and dinner (25-35g per serving), protein shake to fill gaps (25-30g).\n\nProtein first, then fill the rest. Not the other way around.",
+          "action": "Plan tomorrow's meals with protein first. What's your protein source for each meal?",
+          "challenge": "Hit within 20g of your protein target today. Tell Billy your total.",
+          "quiz": {
+            "question": "How many grams of protein does a typical egg contain?",
+            "options": [
+              "A) 2g",
+              "B) 6g",
+              "C) 12g",
+              "D) 20g"
+            ],
+            "correct": "B",
+            "explanation": "One large egg has about 6g of protein. You'd need 3 eggs to get roughly 18g \u2014 a solid breakfast start."
+          },
+          "tigse_tags": [
+            "S"
+          ]
+        },
+        {
+          "day": 12,
+          "title": "Weight Trending \u2014 Signal vs Noise",
+          "identity": "You're becoming someone who reads trends, not single data points.",
+          "content": "Your weight can fluctuate 2-5 lbs in a single day. Water, sodium, food volume, hormones, bowel movements \u2014 all shift the number.\n\nOne weigh-in means nothing. A 7-day average tells the story. Billy calculates your weekly trend automatically.\n\nIf the trend is going down over 2+ weeks, the plan is working. If it's flat for 3+ weeks, something needs adjusting. Ignore daily swings.",
+          "action": "Weigh yourself tomorrow morning. Same time, before eating, after bathroom.",
+          "challenge": "Commit to daily weigh-ins this week. Billy will show your trend line.",
+          "quiz": {
+            "question": "How much can weight naturally fluctuate in a single day?",
+            "options": [
+              "A) 0.1-0.2 lbs",
+              "B) 0.5-1 lb",
+              "C) 2-5 lbs",
+              "D) 8-10 lbs"
+            ],
+            "correct": "C",
+            "explanation": "2-5 lb daily swings are normal. Water, sodium, food volume all contribute. Watch the weekly trend, not the daily number."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        },
+        {
+          "day": 13,
+          "title": "Why Billy Only Tracks Two Numbers",
+          "identity": "You're becoming someone who focuses on what matters and ignores the noise.",
+          "content": "Macros are just categories of calories: protein, carbs, fat. Most apps track all four. Billy tracks two: total calories (energy balance = weight change) and protein (muscle preservation + keeps you full). Carbs vs fat? Doesn't matter for weight loss. Every controlled study shows identical outcomes when calories and protein match. Need more energy for workouts? Eat more carbs. Need to feel fuller? Eat more fat. Your call. We focus on the 20% that drives 80% of results.",
+          "action": "Look at yesterday's food log. Did you hit your calorie and protein targets? That's all that matters today.",
+          "challenge": "Try swapping a carb-heavy meal for a fat-heavy one (or vice versa) and see if you notice any difference in fullness or energy.",
+          "quiz": {
+            "question": "For weight loss, which matters most?",
+            "options": [
+              "A) Eating low carb",
+              "B) Eating low fat",
+              "C) Total calories and protein",
+              "D) Meal timing"
+            ],
+            "correct": "C",
+            "explanation": "Correct! Calories control weight change. Protein preserves muscle. The carb/fat split is personal preference \u2014 not a prescription."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        },
+        {
+          "day": 14,
+          "title": "Food Traps \u2014 Hidden Calories Everywhere",
+          "identity": "You're becoming someone who spots the traps before falling in.",
+          "content": "Sneaky calorie bombs:\n\n1. Liquid calories \u2014 a Frappuccino is 400+ cal. OJ is 220 cal/glass. Your body doesn't register liquid calories as fullness.\n\n2. \"Healthy\" foods \u2014 granola (450 cal/cup), acai bowls (600+ cal), trail mix (700 cal/cup). Healthy \u2260 low calorie.\n\n3. Condiment creep \u2014 ranch adds 140 cal per 2 tbsp. Oil adds 120 cal per tablespoon.\n\nMost food traps aren't about weakness. You're in the wrong environment. Break room donuts, pantry chips \u2014 the trap is set before you walk in.",
+          "action": "Check one condiment or drink you had today. Look up the calories. Surprised?",
+          "challenge": "Find your biggest hidden calorie source this week and tell Billy.",
+          "quiz": {
+            "question": "Why are liquid calories particularly problematic for weight loss?",
+            "options": [
+              "A) They're always unhealthy",
+              "B) Your body doesn't register fullness from liquids the same as solids",
+              "C) They contain more sugar than food",
+              "D) They slow your metabolism"
+            ],
+            "correct": "B",
+            "explanation": "Liquid calories bypass your satiety signals. You can drink 500 calories and still feel hungry."
+          },
+          "tigse_tags": [
+            "E",
+            "S"
+          ]
+        },
+        {
+          "day": 15,
+          "title": "Week 2 \u2014 Food Patterns Revealed",
+          "identity": "You're becoming someone who sees their food habits clearly.",
+          "content": "Two weeks down. You now have real food data. Look at your scores from this week.\n\nWhich days scored highest? What did those days have in common? Where did protein fall short? Which meals are easy wins and which are trouble spots?\n\nThis isn't about perfection. It's about finding the 2-3 changes that would move the needle most. Fix those. Leave the rest alone.\n\nNext week: exercise enters the picture.",
+          "action": "Review your food scores from this week. Find your best day and worst day.",
+          "challenge": "Tell Billy: what's the one food change that would have the biggest impact?",
+          "quiz": {
+            "question": "When reviewing a week of food data, what should you focus on first?",
+            "options": [
+              "A) Your worst day",
+              "B) Patterns across the week",
+              "C) The exact calorie count",
+              "D) What other people eat"
+            ],
+            "correct": "B",
+            "explanation": "Patterns reveal your real habits. One bad day is noise. Recurring patterns are signal \u2014 and that's where the leverage is."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "title": "Exercise",
+      "days": [
+        {
+          "day": 16,
+          "title": "Minimum Effective Dose \u2014 Less Than You Think",
+          "identity": "You're becoming someone who trains smart, not just hard.",
+          "content": "You don't need 2 hours in the gym. The minimum effective dose for health benefits is 150 minutes of moderate activity per week \u2014 that's 3 sessions of 50 minutes, or 5 sessions of 30 minutes.\n\nFor fat loss specifically, the hierarchy is: 1) Calorie deficit (nutrition), 2) Resistance training (preserve muscle), 3) Steps/NEAT, 4) Cardio.\n\nNotice cardio is last. Most people have it first. Start with 3 sessions per week. Build from there.\n\nThe key principle that makes exercise WORK long-term: progressive overload. Your body adapts to any stimulus you give it. If you do the same workout with the same weight for months, your body stops changing. The stimulus must increase \u2014 add 5 lbs, add a rep, add a set. Small increases every week compound into massive changes over 6 months. This is why tracking your lifts matters.",
+          "action": "Schedule 3 exercise sessions this week. Put them in your calendar. Implementation intention: When it's [day/time], I will [exercise type] at [location].",
+          "challenge": "Tell Billy what kind of exercise you enjoy (or tolerate). Weights? Walking? Swimming?",
+          "quiz": {
+            "question": "What's the recommended minimum weekly exercise for health benefits?",
+            "options": [
+              "A) 30 minutes total",
+              "B) 60 minutes total",
+              "C) 150 minutes of moderate activity",
+              "D) 300 minutes of intense activity"
+            ],
+            "correct": "C",
+            "explanation": "150 minutes/week of moderate activity \u2014 about 30 min x 5 days or 50 min x 3 days. Achievable for anyone."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        },
+        {
+          "day": 17,
+          "title": "Resistance Training \u2014 Why Lifting Beats Cardio",
+          "identity": "You're becoming someone who builds their body, not just shrinks it.",
+          "content": "Cardio burns calories while you do it. Resistance training burns calories for 24-48 hours after (EPOC).\n\nThe real win: muscle is metabolically active. Every pound burns 6-10 cal/day at rest. Add 5 lbs of muscle and your baseline burn goes up permanently.\n\nDuring a deficit, resistance training keeps your body from burning muscle for fuel. Without it, up to 25% of weight lost can be muscle. With it, you keep what matters.\n\nCARDIO TYPES \u2014 NOT ALL EQUAL:\n\u2022 Zone 2 (conversational pace) \u2014 walking, easy biking, light swimming. You can hold a conversation. This is the fat-burning sweet spot. Low stress on your body, high recovery, sustainable daily. Most of your cardio should be here.\n\u2022 HIIT (high intensity intervals) \u2014 sprints, Tabata, metabolic circuits. Powerful but taxing. Max 1-2x per week. More than that wrecks recovery and spikes cortisol.\n\u2022 Steps as cardio \u2014 10K steps \u2248 500 cal burn without the recovery cost of a gym session. No soreness, no CNS fatigue, no hormonal stress. It's the lowest-cost calorie burn available.\n\nThe optimal combo: lift 3x/week + walk daily + HIIT once (optional). That's it.",
+          "action": "Do a bodyweight workout today: 3 sets each of push-ups, squats, and rows (or equivalent).",
+          "challenge": "Log your workout with Billy. Even if it's short \u2014 log it.",
+          "quiz": {
+            "question": "During a calorie deficit without resistance training, how much of the weight lost can be muscle?",
+            "options": [
+              "A) 0% \u2014 you only lose fat",
+              "B) Up to 10%",
+              "C) Up to 25%",
+              "D) 50%+"
+            ],
+            "correct": "C",
+            "explanation": "Up to 25% of weight lost can be muscle without resistance training. Lifting tells your body: keep the muscle, burn the fat."
+          },
+          "tigse_tags": [
+            "G"
+          ]
+        },
+        {
+          "day": 18,
+          "title": "Progressive Overload \u2014 The One Principle",
+          "identity": "You're becoming someone who gets a little stronger every week.",
+          "content": "Your body adapts to stress. If you do the same workout forever, you stop progressing. Progressive overload is the fix.\n\nThree ways to overload: add weight (even 2.5 lbs), add reps (8 \u2192 10 \u2192 12), or add sets (2 \u2192 3). Pick one variable per exercise per week.\n\nYou don't need to bench press 300 lbs. You need to bench more than last week. Consistency + small increases = remarkable results over 6 months.",
+          "action": "Write down the weights/reps for your main exercises today. This is your baseline.",
+          "challenge": "Next workout, add one rep or 2.5 lbs to at least one exercise.",
+          "quiz": {
+            "question": "What is progressive overload?",
+            "options": [
+              "A) Working out until failure every session",
+              "B) Gradually increasing weight, reps, or sets over time",
+              "C) Doing a new workout every day",
+              "D) Training for 2+ hours"
+            ],
+            "correct": "B",
+            "explanation": "Progressive overload means gradually increasing demands on your muscles. Small, consistent increases drive long-term gains."
+          },
+          "tigse_tags": [
+            "G"
+          ]
+        },
+        {
+          "day": 19,
+          "title": "Life Score \u2014 Your Daily Grade",
+          "identity": "You're becoming someone who measures the whole picture, not just the scale.",
+          "content": "Billy now calculates a Life Score from all your pillars: sleep, food, exercise, steps. Each pillar is scored, then combined into a single daily number.\n\nThis matters because health isn't one metric. You can nail your diet but wreck your sleep. You can exercise daily but eat garbage. The Life Score catches the full picture.\n\nAim for consistency, not perfection. A 7/10 every day beats a 10 on Monday and a 3 by Thursday.",
+          "action": "Check your Life Score in tonight's check-in. Which pillar is your weakest?",
+          "challenge": "Improve your lowest-scoring pillar tomorrow. Just that one.",
+          "quiz": {
+            "question": "Why is a combined Life Score more useful than tracking any single metric?",
+            "options": [
+              "A) Single metrics are unreliable",
+              "B) It catches imbalances \u2014 you might nail food but wreck sleep",
+              "C) It's easier to calculate",
+              "D) It replaces the need for individual tracking"
+            ],
+            "correct": "B",
+            "explanation": "Health is multi-dimensional. The Life Score reveals which pillar is dragging the others down."
+          },
+          "tigse_tags": [
+            "S"
+          ]
+        },
+        {
+          "day": 20,
+          "title": "Recovery \u2014 Rest Days Are Not Lazy Days",
+          "identity": "You're becoming someone who respects the process, including the rest.",
+          "content": "Muscle doesn't grow in the gym. It grows during recovery. Training creates micro-tears in muscle fiber. Sleep, nutrition, and rest repair them \u2014 stronger than before.\n\nOvertraining tanks your cortisol, wrecks your sleep, and stalls progress. The minimum recovery: 48 hours between training the same muscle group. Sleep is the #1 recovery tool \u2014 circling back to Week 1.\n\nRest days are part of the plan, not a break from it.",
+          "action": "If you trained yesterday, take a rest day today. Walk, stretch, but don't lift.",
+          "challenge": "Notice how your body feels on a rest day vs a training day. Tell Billy.",
+          "quiz": {
+            "question": "How long should you wait before training the same muscle group again?",
+            "options": [
+              "A) 12 hours",
+              "B) 24 hours",
+              "C) At least 48 hours",
+              "D) 1 week"
+            ],
+            "correct": "C",
+            "explanation": "48 hours minimum for the same muscle group. That's when repair and growth happen. Training sooner can hinder recovery."
+          },
+          "tigse_tags": [
+            "G",
+            "S"
+          ]
+        },
+        {
+          "day": 21,
+          "title": "Building Your Routine \u2014 A Beginner's Split",
+          "identity": "You're becoming someone who has a plan, not just good intentions.",
+          "content": "Three proven beginner splits:\n\n1) Full Body 3x/week \u2014 every muscle group each session. Best for beginners. Mon/Wed/Fri.\n2) Upper/Lower 4x/week \u2014 alternate upper and lower body.\n3) Push/Pull/Legs \u2014 chest+shoulders+triceps, back+biceps, legs.\n\nFor most people: full body 3x/week. Compound movements cover everything. Simple beats clever.\n\nCOMPOUND vs ISOLATION:\nCompound lifts work multiple joints and muscle groups at once \u2014 squat, deadlift, bench press, overhead press, rows. One squat works quads, glutes, hamstrings, core, and back. One bicep curl works... biceps. Beginners should build their routine around 4-5 compound lifts. Isolation (curls, lateral raises) is seasoning, not the meal.\n\nSTARTING STRENGTH (recommended for true beginners):\nMark Rippetoe's Starting Strength is the gold standard beginner program. Two workouts alternated 3x/week:\n\u2022 Workout A: Squat, Bench Press, Deadlift\n\u2022 Workout B: Squat, Overhead Press, Barbell Row\nAdd 5 lbs per session on upper body, 10 lbs on lower body. Linear progression works for 3-6 months before you need anything fancier.\n\nPack your gym bag tonight. Put it by the front door. When you see it tomorrow, the decision is already made. Design the environment, not the motivation.",
+          "action": "Pick a split. Tell Billy which one and which days you'll train. Then pack your bag tonight and set it by the door.",
+          "challenge": "Write out your first week's plan: which exercises, which days. Implementation intention: When I wake up on [training day], I will see my bag and go.",
+          "quiz": {
+            "question": "What's the best training split for most beginners?",
+            "options": [
+              "A) Body part split (chest day, arm day, etc.)",
+              "B) Full body 3x/week",
+              "C) Twice daily cardio",
+              "D) 6-day push/pull/legs"
+            ],
+            "correct": "B",
+            "explanation": "Full body 3x/week hits every muscle group with enough frequency and recovery for beginners. Simple and effective."
+          },
+          "tigse_tags": [
+            "S",
+            "E"
+          ]
+        },
+        {
+          "day": 22,
+          "title": "The Joy Check \u2014 Introducing Your PJ Score",
+          "identity": "You are becoming someone who builds a process worth enjoying.",
+          "content": "Three weeks in. Sleep, food, exercise \u2014 all running. But here is the question nobody asks: are you actually enjoying this?\n\nStarting today, Billy asks you one question every evening: How did today feel? You answer 1-5.\n\n1 = Hate it. 2 = Dragging. 3 = Fine. 4 = Good. 5 = Flow.\n\nThis is your PJ (Process Joy) score. It is not soft. It is strategic. Research shows that enjoyment predicts adherence better than results do. If your PJ drops below 3 consistently, Billy adjusts the protocol \u2014 not you. The system bends to fit you, not the other way around.\n\nBecause a plan you hate is a plan you quit.",
+          "action": "Tonight when Billy asks how your day felt, answer honestly. This is not a performance review. It is a calibration tool.",
+          "challenge": "Reflect: on a scale of 1-5, how much have you enjoyed the last 3 weeks? What would make it a 4 or 5?",
+          "quiz": {
+            "question": "If your PJ score is consistently 2 or below, what should you do?",
+            "options": [
+              "A) Push harder and be more disciplined",
+              "B) Adjust the protocol to something more enjoyable",
+              "C) Quit the program",
+              "D) Ignore it and focus on the numbers"
+            ],
+            "correct": "B",
+            "explanation": "Below 3, the system adjusts, not the person. Sustainable results come from enjoying the process. A plan you hate is a plan you quit."
+          },
+          "tigse_tags": [
+            "G",
+            "S",
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "title": "Inner Game",
+      "days": [
+        {
+          "day": 23,
+          "title": "Why Journal \u2014 Your Brain's Defrag",
+          "identity": "You're becoming someone who processes life instead of just surviving it.",
+          "content": "David Allen calls it a 'mind sweep.' Write everything in your head. Every worry, task, idea, fear, hope. Get it ALL out. Your brain is for having ideas, not holding them.\n\nExpressive writing reduces cortisol, improves immune function, and helps you sleep. A University of Texas study found people who journaled had 50% fewer doctor visits over 6 months.\n\nTwo minutes. Stream of consciousness. No editing, no grammar, no audience. Get it out of your head and onto the page.",
+          "action": "Do a full brain dump right now. Text it to Billy or write it down. Every open loop, every nagging thought. Empty the tank.",
+          "challenge": "Journal before bed tonight. Notice if you sleep differently with an empty head.",
+          "quiz": {
+            "question": "What did the University of Texas study find about people who journaled regularly?",
+            "options": [
+              "A) They gained muscle faster",
+              "B) They had 50% fewer doctor visits over 6 months",
+              "C) They lost more weight",
+              "D) They exercised more often"
+            ],
+            "correct": "B",
+            "explanation": "50% fewer doctor visits. Expressive writing reduces cortisol and improves immune function. The pen is literally medicine."
+          },
+          "tigse_tags": [
+            "S",
+            "I"
+          ]
+        },
+        {
+          "day": 24,
+          "title": "Journal Prompts \u2014 When You Don't Know What to Write",
+          "identity": "You're becoming someone who knows how to access their own thoughts.",
+          "content": "Five prompts for when the blank page stares back:\n\n1. What's taking up the most mental space right now?\n2. What went well today? What didn't?\n3. What am I avoiding, and why?\n4. If I could only do one thing tomorrow, what would it be?\n5. How does my body feel right now?\n\nPick one. Set a 2-minute timer. Write without stopping. Don't read it back. The value is in the writing, not the reading.",
+          "action": "Pick one prompt from above. Write for 2 minutes without stopping.",
+          "challenge": "Try a different prompt tomorrow. See which one unlocks more.",
+          "quiz": {
+            "question": "What's the most important rule for a brain-dump journal session?",
+            "options": [
+              "A) Use proper grammar",
+              "B) Write without stopping or editing",
+              "C) Write at least 500 words",
+              "D) Read it back immediately after"
+            ],
+            "correct": "B",
+            "explanation": "Write without stopping. Editing engages your inner critic and defeats the purpose. The value is in getting thoughts OUT, not making them pretty."
+          },
+          "tigse_tags": [
+            "S",
+            "I"
+          ]
+        },
+        {
+          "day": 25,
+          "title": "Identity Shift \u2014 Who You're Becoming",
+          "identity": "You're becoming someone who lives this way, not someone who's on a program.",
+          "content": "\"I'm trying to lose weight\" vs \"I take care of my body.\" Same behavior, different identity. James Clear says identity-based habits stick longer than outcome-based goals. When you say \"I'm someone who logs my food,\" the habit becomes about who you ARE.\n\nNow try this: write a letter FROM your future self \u2014 the you who's 6 months from now, 30 lbs lighter, sleeping 8 hours, crushing their macros. What does that person say to you today? What do they thank you for starting?",
+          "action": "Write a short letter from your future self to your current self. What does Future You say? What are they grateful you started?",
+          "challenge": "Send Billy your future self letter. Then complete this sentence: 'I'm someone who...'",
+          "quiz": {
+            "question": "Why do identity-based habits stick longer than outcome-based goals?",
+            "options": [
+              "A) They're easier to measure",
+              "B) They tie the behavior to who you ARE, not just what you want",
+              "C) They're more flexible",
+              "D) They require less effort"
+            ],
+            "correct": "B",
+            "explanation": "Identity-based habits attach the behavior to your self-concept. 'I'm a person who exercises' is stickier than 'I want to lose 20 lbs.'"
+          },
+          "tigse_tags": [
+            "I",
+            "T"
+          ]
+        },
+        {
+          "day": 26,
+          "title": "Religious Meditation \u2014 Your Spiritual Anchor",
+          "identity": "You're becoming someone who feeds their soul before the world feeds them noise.",
+          "content": "Religious Meditation is not meditation (that's Week 5). It's not sitting in silence doing nothing. Religious Meditation is your spiritual practice \u2014 dedicated time to connect with something bigger than yourself.\n\nWhether that's the Bible, the Torah, the Quran, a devotional book, or just a prayer \u2014 this is your time with the divine. Some people read scripture. Some pray. Some sit with a devotional and a cup of coffee. The form doesn't matter. What matters is that you're feeding your soul, not your mind.\n\nMeditation trains your attention. Journaling processes your thoughts. Religious Meditation is different \u2014 it's the part where you look UP instead of in. Every major faith tradition has a version of this. Even if you're agnostic, there's value in sitting with questions bigger than your to-do list.\n\nThis is the spiritual component of Base 6. Don't skip it because it feels soft. The people who last \u2014 who build real change that sticks \u2014 have something anchoring them beyond willpower.",
+          "action": "Do your Religious Meditation today. Read a chapter of scripture, pray for 5 minutes, work through a devotional, or sit with whatever spiritual practice connects you to something bigger. Implementation intention: When I [pour my morning coffee / sit down before bed], I will spend 10 minutes in my spiritual practice.",
+          "challenge": "Tell Billy what your Religious Meditation practice looked like today. What did you read, pray about, or reflect on?",
+          "quiz": {
+            "question": "What is Religious Meditation in the Base 6 system?",
+            "options": [
+              "A) Sitting in silence doing nothing",
+              "B) Dedicated time for spiritual practice \u2014 prayer, scripture, devotional reading",
+              "C) The same thing as meditation",
+              "D) A 5-minute mindfulness exercise"
+            ],
+            "correct": "B",
+            "explanation": "Religious Meditation is your spiritual practice \u2014 prayer, scripture reading, devotionals, or whatever connects you to something bigger. It's distinct from meditation (attention training) and journaling (processing thoughts). This is feeding your soul."
+          },
+          "tigse_tags": [
+            "S",
+            "T"
+          ]
+        },
+        {
+          "day": 27,
+          "title": "Stress and Fat \u2014 The Cortisol Connection",
+          "identity": "You're becoming someone who manages stress as part of their health strategy.",
+          "content": "Chronic stress elevates cortisol. Elevated cortisol promotes visceral fat storage \u2014 especially around the midsection. It also increases appetite, disrupts sleep, and impairs recovery.\n\nThis is why inner work IS physical work. Journaling reduces cortisol. Religious meditation reduces cortisol. Sleep reduces cortisol. You've been building a stress management system without realizing it.\n\nThe guy who manages stress and eats okay will outperform the stressed-out guy with a perfect diet. Every time.",
+          "action": "Rate your stress today 1-10. Notice where you hold tension in your body.",
+          "challenge": "Do your journal AND religious meditation today. See if your stress rating changes by evening.",
+          "quiz": {
+            "question": "Where does cortisol-driven fat storage primarily accumulate?",
+            "options": [
+              "A) Arms and legs",
+              "B) Visceral fat around the midsection",
+              "C) Evenly across the body",
+              "D) Face and neck"
+            ],
+            "correct": "B",
+            "explanation": "Cortisol drives visceral fat storage \u2014 the dangerous kind around your organs and midsection. Stress management is a fat loss tool."
+          },
+          "tigse_tags": [
+            "G",
+            "S"
+          ]
+        },
+        {
+          "day": 28,
+          "title": "The Compound Effect \u2014 Small Daily Actions",
+          "identity": "You're becoming someone who trusts the process over the feeling.",
+          "content": "1% better daily = 37x better in a year. That math is real (1.01^365 = 37.78). But the flip side is also true: 1% worse = 0.03 in a year.\n\nFour weeks ago you didn't track anything. Now you have a system. That's not willpower \u2014 that's identity change. Ben Hardy says personality isn't permanent. You're proving it.\n\nThe people who get results aren't more motivated. They're more consistent. They do the boring stuff on the days they don't feel like it.",
+          "action": "Look at your Week 1 data vs this week. What's changed?",
+          "challenge": "Tell Billy your biggest improvement from Week 1 to now. Then celebrate it \u2014 say 'I built that' out loud.",
+          "quiz": {
+            "question": "If you improve 1% every day for a year, how much better are you at the end?",
+            "options": [
+              "A) 3.65x (365%)",
+              "B) 12x",
+              "C) 37x",
+              "D) 100x"
+            ],
+            "correct": "C",
+            "explanation": "1.01^365 = 37.78. The compound effect is real \u2014 but it requires consistency over time. No single day feels dramatic."
+          },
+          "tigse_tags": [
+            "G",
+            "I"
+          ]
+        },
+        {
+          "day": 29,
+          "title": "Week 4 \u2014 The Full Picture Emerging",
+          "identity": "You're becoming someone who has both the outer AND inner game.",
+          "content": "Four weeks. Sleep, food, exercise, journal, religious meditation \u2014 five pillars active. You've built the monitoring system (food scores, Life Score, weight trend) AND the inner tools (journal, religious meditation).\n\nMost fitness programs are all external. Eat this. Lift that. They ignore the 80% of the battle that happens between your ears.\n\nOne more pillar to go: meditation. Then you have the complete system. But honestly? You already have enough to change your life. Everything from here is refinement.",
+          "action": "Check your Life Score trend. Is it climbing? Flat? What's dragging it down?",
+          "challenge": "Tell Billy: which pillar surprised you most \u2014 the one you expected to hate but actually helps?",
+          "quiz": {
+            "question": "Why does BillyFit include journaling and religious meditation alongside food and exercise?",
+            "options": [
+              "A) To fill time in the program",
+              "B) Because the inner game (stress, mindset, processing) directly impacts physical results",
+              "C) It's just for mental health, not physical health",
+              "D) They're optional bonuses"
+            ],
+            "correct": "B",
+            "explanation": "Stress drives cortisol, cortisol drives fat storage and cravings. Inner work isn't separate from physical results \u2014 it's foundational to them."
+          },
+          "tigse_tags": [
+            "S",
+            "T",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "title": "Meditation",
+      "days": [
+        {
+          "day": 30,
+          "title": "Meditation Basics \u2014 Noticing, Not Emptying",
+          "identity": "You're becoming someone who can sit with discomfort instead of running from it.",
+          "content": "Meditation isn't about clearing your mind. It's about noticing when your mind wanders and gently bringing it back. That's it. The wandering IS the exercise.\n\nThink of it like bicep curls for attention. Each time you notice you've drifted and return to the breath \u2014 that's one rep.\n\nStart with 5 minutes. Sit comfortably. Close your eyes. Focus on your breath. When you drift (you will), come back. No judgment.",
+          "action": "Set a 5-minute timer. Sit. Breathe. When your mind wanders, bring it back. Log it with Billy.",
+          "challenge": "Count how many times your mind wandered in 5 minutes. Tell Billy the number.",
+          "quiz": {
+            "question": "What's the actual 'exercise' in meditation?",
+            "options": [
+              "A) Clearing your mind completely",
+              "B) Noticing when your mind wanders and returning to the breath",
+              "C) Thinking positive thoughts",
+              "D) Breathing as slowly as possible"
+            ],
+            "correct": "B",
+            "explanation": "The rep is: notice you drifted \u2192 come back. That's the whole exercise. Your mind WILL wander. That's not failure \u2014 that's the workout."
+          },
+          "tigse_tags": [
+            "S"
+          ]
+        },
+        {
+          "day": 31,
+          "title": "Breathing Patterns \u2014 Tools for Every Situation",
+          "identity": "You're becoming someone with a manual override for their nervous system.",
+          "content": "Three breathing patterns, three purposes:\n\n1) Box breathing (4-4-4-4): Inhale 4, hold 4, exhale 4, hold 4. Focus and calm. Good for work stress.\n\n2) 4-7-8 breathing: Inhale 4, hold 7, exhale 8. Sleep trigger. The long exhale activates parasympathetic nervous system.\n\n3) 4-4-6 relaxing: Inhale 4, hold 4, exhale 6. Gentle calm-down. Good for daily meditation.\n\nThe extended exhale is the key in all of them. Longer exhale = rest-and-digest activation.",
+          "action": "Try 4-7-8 breathing tonight before bed. Three cycles. Implementation intention: When I get into bed, I will do 3 cycles of 4-7-8 breathing before closing my eyes.",
+          "challenge": "Use box breathing during a stressful moment today. Tell Billy if it helped.",
+          "quiz": {
+            "question": "Which breathing pattern is specifically designed to help you fall asleep?",
+            "options": [
+              "A) Box breathing (4-4-4-4)",
+              "B) 4-7-8 breathing",
+              "C) Rapid breathing (1-1-1)",
+              "D) 4-4-6 breathing"
+            ],
+            "correct": "B",
+            "explanation": "4-7-8 breathing. The long exhale (8 counts) activates the parasympathetic nervous system, signaling your body to downshift into sleep mode."
+          },
+          "tigse_tags": [
+            "S",
+            "E"
+          ]
+        },
+        {
+          "day": 32,
+          "title": "Mind-Body Connection \u2014 Meditation as Physical Health",
+          "identity": "You're becoming someone who trains their mind like they train their body.",
+          "content": "Meditation isn't just mental health. A Harvard study found 8 weeks of meditation practice reduced cortisol by 23%. Lower cortisol = better sleep, less belly fat, fewer cravings.\n\nMeditation also improves heart rate variability (HRV) \u2014 a key marker of recovery and stress resilience. Higher HRV = your body recovers faster from workouts.\n\nThis is why meditation is pillar 6, not a nice-to-have. It makes pillars 1-5 work better.",
+          "action": "Meditate for 5 minutes today. Notice your heart rate before and after.",
+          "challenge": "Track 3 consecutive days of meditation this week. See if your sleep scores change.",
+          "quiz": {
+            "question": "By how much can regular meditation reduce cortisol levels?",
+            "options": [
+              "A) 5%",
+              "B) 10%",
+              "C) 23%",
+              "D) 50%"
+            ],
+            "correct": "C",
+            "explanation": "Harvard research showed 23% cortisol reduction after 8 weeks of practice. That translates to real changes in sleep, fat storage, and recovery."
+          },
+          "tigse_tags": [
+            "G",
+            "S"
+          ]
+        },
+        {
+          "day": 33,
+          "title": "Advanced Insights \u2014 What Your Data Says About You",
+          "identity": "You're becoming someone who uses data to make smarter decisions, not just track effort.",
+          "content": "You now have 4+ weeks of data. Billy can see patterns you can't.\n\nWhich day of the week is your worst? (It's usually Saturday or Sunday.) Does a bad sleep night predict a bad food day? (Almost always yes.) Do you exercise more in the morning or evening?\n\nBilly's insights feature highlights these patterns. Use them. The goal isn't more data \u2014 it's better decisions from the data you already have.",
+          "action": "Ask Billy: 'Show me my insights.' Review the patterns.",
+          "challenge": "Pick one insight and adjust your plan for next week based on it.",
+          "quiz": {
+            "question": "What typically predicts a bad food day in most users' data?",
+            "options": [
+              "A) A rest day from exercise",
+              "B) A bad night of sleep",
+              "C) Eating out",
+              "D) Monday stress"
+            ],
+            "correct": "B",
+            "explanation": "Bad sleep \u2192 elevated ghrelin \u2192 more cravings \u2192 worse food choices. The cascade effect from Week 1 shows up in the data every time."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        },
+        {
+          "day": 34,
+          "title": "Habit Stacking \u2014 Attach New to Old",
+          "identity": "You're becoming someone who builds systems, not motivation.",
+          "content": "BJ Fogg's Tiny Habits formula: After [anchor], I [behavior], then I [celebrate]. The anchor is something you already do. The behavior is the new habit. The celebration wires it in.\n\nExample: After I pour my morning coffee, I log yesterday's sleep, then I say 'done' out loud. After I brush my teeth at night, I journal for 2 minutes, then I nod and smile.\n\nThe celebration is the secret weapon. Emotion creates habit, not repetition. Feel good after the action and your brain wants to do it again.",
+          "action": "Build one habit stack using the formula: After [anchor], I [behavior], then I [celebration]. Text it to Billy.",
+          "challenge": "Try your habit stack for 3 days and report back. Did the celebration feel weird? Good \u2014 keep doing it.",
+          "quiz": {
+            "question": "What is the formula for habit stacking?",
+            "options": [
+              "A) Do the hardest thing first each morning",
+              "B) After [current habit], I will [new habit]",
+              "C) Repeat the habit 21 times to make it stick",
+              "D) Reward yourself after each new habit"
+            ],
+            "correct": "B",
+            "explanation": "'After [current habit], I will [new habit].' The existing habit provides a built-in trigger. No willpower required \u2014 just sequence."
+          },
+          "tigse_tags": [
+            "S",
+            "E"
+          ]
+        },
+        {
+          "day": 35,
+          "title": "The Non-Negotiable Minimum \u2014 Your Worst Day Protocol",
+          "identity": "You're becoming someone who never has a zero day.",
+          "content": "Bad days happen. Travel, sickness, stress, life. BJ Fogg says scale any habit to 2 minutes. Your worst day still includes: log sleep (30 sec), log one meal (30 sec), walk to the mailbox (2 min). That's your floor. Never go below it.\n\nA 2/10 day is infinitely better than a 0. The streak doesn't break. The identity doesn't slip. Tomorrow you go back to full effort.\n\nThe non-negotiable minimum keeps the chain alive even when everything else falls apart.",
+          "action": "Write down your non-negotiable minimum: the 3 things you'll do even on your worst day. Make each one under 2 minutes.",
+          "challenge": "Tell Billy your worst-day protocol. Lock it in. When life goes sideways, I will still [minimum 1], [minimum 2], [minimum 3].",
+          "quiz": {
+            "question": "Why is a 2/10 day better than a 0/10 day?",
+            "options": [
+              "A) You still burn significant calories",
+              "B) It maintains the habit loop and protects your identity",
+              "C) It doesn't matter \u2014 both are bad",
+              "D) It counts toward your weekly average"
+            ],
+            "correct": "B",
+            "explanation": "A 2/10 day keeps the habit loop intact and your identity as 'someone who does this' alive. A zero breaks the chain and makes restarting harder."
+          },
+          "tigse_tags": [
+            "S",
+            "I"
+          ]
+        },
+        {
+          "day": 36,
+          "title": "Week 5 \u2014 Six Pillars Active",
+          "identity": "You're becoming someone who has a complete system, not a collection of habits.",
+          "content": "All six pillars are live: sleep, food, exercise, journal, religious meditation, meditation. You're running the full BillyFit system.\n\nLook at your Life Score trend from Week 1 to now. The trajectory matters more than any single number. Are you more consistent? Are your worst days less bad?\n\nOne week left. Week 6 is about integration \u2014 making this sustainable for month 2, 6, and beyond. You're not building habits anymore. You're building a lifestyle.",
+          "action": "Compare your Week 1 Life Scores to this week. What's the trend?",
+          "challenge": "Tell Billy: which pillar feels most natural now? Which still feels forced?",
+          "quiz": {
+            "question": "What's more important than any single Life Score number?",
+            "options": [
+              "A) Having a perfect score at least once",
+              "B) The trajectory and consistency over weeks",
+              "C) Scoring above 8 every day",
+              "D) Your step count"
+            ],
+            "correct": "B",
+            "explanation": "Trajectory over time beats any single score. Improving from a 5 average to a 7 average is more meaningful than one random 10."
+          },
+          "tigse_tags": [
+            "S",
+            "G"
+          ]
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "title": "Integration",
+      "days": [
+        {
+          "day": 37,
+          "title": "You Built the Machine \u2014 Now Run It",
+          "identity": "You're becoming someone who uses 'Who Not How' to maintain their system.",
+          "content": "Six pillars. Five weeks of data. A complete health system built one piece at a time.\n\nYou stopped trying to figure out nutrition alone. Billy does the math. You stopped guessing on workouts. Billy tracks the volume. That's not lazy \u2014 that's leverage. Dan Sullivan calls it 'Who Not How.' Ask 'who can help' not 'how do I do this.'\n\nThe machine is built. Now the work is maintenance and refinement. Show up, log, check your scores, adjust. The system does the rest.",
+          "action": "Run your full routine today. All 6 pillars. Log everything. Let the system do the heavy lifting.",
+          "challenge": "Hit all 6 pillars today. When you finish, tell Billy 'Done' and feel it. That's your celebration.",
+          "quiz": {
+            "question": "Why did BillyFit introduce one pillar at a time over 5 weeks instead of all at once?",
+            "options": [
+              "A) To stretch out the program",
+              "B) Because each pillar needs time to root before adding the next",
+              "C) To keep costs low",
+              "D) Because research says programs should be 6 weeks"
+            ],
+            "correct": "B",
+            "explanation": "Each pillar needs time to become automatic before adding complexity. Stacking too early causes overwhelm and dropout."
+          },
+          "tigse_tags": [
+            "S",
+            "T"
+          ]
+        },
+        {
+          "day": 38,
+          "title": "When You Fall Off \u2014 The Next Meal Mentality",
+          "identity": "You're becoming someone who recovers fast, not someone who never fails.",
+          "content": "You will fall off. Not if \u2014 when. A bad meal, a missed workout, a week where everything goes sideways.\n\nKahneman's research shows we feel losses twice as strongly as gains. Missing a day feels devastating \u2014 but the streak doesn't matter. The trend does. Miss a day, log the next meal. Never two in a row.\n\nYou've built momentum. One miss doesn't erase it. The next opportunity is always the next meal, the next sleep, the next workout. Not next Monday. Now.",
+          "action": "Think of the last time you fell off a plan. How long did it take to restart? Could it be shorter?",
+          "challenge": "Write this down: 'Next meal. Not next Monday.' When I miss, I will log the very next thing.",
+          "quiz": {
+            "question": "What separates people who achieve long-term results from those who quit?",
+            "options": [
+              "A) Willpower",
+              "B) Genetics",
+              "C) Recovery speed after setbacks",
+              "D) A better diet plan"
+            ],
+            "correct": "C",
+            "explanation": "Recovery speed. Everyone falls off. The difference is how fast you get back \u2014 next meal, not next Monday."
+          },
+          "tigse_tags": [
+            "G",
+            "I"
+          ]
+        },
+        {
+          "day": 39,
+          "title": "Metabolic Adaptation \u2014 When Progress Stalls",
+          "identity": "You're becoming someone who understands their body's defense mechanisms.",
+          "content": "After weeks in a deficit, your body adapts. Metabolism slows, NEAT decreases unconsciously, hunger hormones ramp up. This is metabolic adaptation \u2014 your body protecting against starvation.\n\nFixes: 1) Diet breaks \u2014 eat at maintenance for 1-2 weeks every 8-12 weeks. 2) Refeed days \u2014 one day at maintenance, higher carbs. 3) Adjust deficit \u2014 stalled 3+ weeks? Drop 100-200 cal or add steps.\n\nPlateaus aren't failure. They're your body being smart. Adjust and keep moving.",
+          "action": "Check your weight trend. Has it stalled for 2+ weeks? If yes, ask Billy for adjustment options.",
+          "challenge": "Tell Billy if you've noticed any signs of adaptation: increased hunger, lower energy, stalled weight.",
+          "quiz": {
+            "question": "What is a 'diet break' and when should you use one?",
+            "options": [
+              "A) Quitting your diet \u2014 use when frustrated",
+              "B) Eating at maintenance for 1-2 weeks every 8-12 weeks to counter adaptation",
+              "C) Fasting for 24 hours",
+              "D) Switching to a new diet plan"
+            ],
+            "correct": "B",
+            "explanation": "A diet break is eating at maintenance calories for 1-2 weeks. It resets hunger hormones and gives your metabolism a breather without losing progress."
+          },
+          "tigse_tags": [
+            "G",
+            "S"
+          ]
+        },
+        {
+          "day": 40,
+          "title": "Goal Recalibration \u2014 Update the Target",
+          "identity": "You're becoming someone who sets goals from data, not from hope.",
+          "content": "Your goals from Day 1 were based on estimates. Now you have 5+ weeks of real data. Your actual rate of loss, your adherence patterns, your strengths and weak spots.\n\nBilly can now project realistic timelines: at your current rate, here's when you'll hit your goal. If you want to speed up, here's what to change. If you want to slow down for sustainability, here's that math too.\n\nGood goals are specific, measurable, and grounded in YOUR data. Not someone else's timeline.",
+          "action": "Ask Billy to recalculate your projections based on real data.",
+          "challenge": "Set an updated goal for the next 30 days. Make it specific and realistic.",
+          "quiz": {
+            "question": "Why should you recalibrate goals after 5+ weeks of data?",
+            "options": [
+              "A) Because initial goals are always wrong",
+              "B) To feel better about your progress",
+              "C) Because real data gives more accurate projections than Day 1 estimates",
+              "D) Goals should change weekly"
+            ],
+            "correct": "C",
+            "explanation": "Day 1 goals are educated guesses. Five weeks of data tells you your actual rate of change, adherence patterns, and realistic timelines."
+          },
+          "tigse_tags": [
+            "T",
+            "S"
+          ]
+        },
+        {
+          "day": 41,
+          "title": "The Long Game \u2014 Month 2, Month 6, Year 1",
+          "identity": "You're becoming someone who plays the long game, not the quick fix.",
+          "content": "Don't measure the gap between you and your goal. Measure the gap between you and where you started. That gap is called progress.\n\nMonth 1: build the system, establish habits. That's what you just did. Month 2: optimize and refine. Month 6: results get visible \u2014 10-15% body composition change. Others notice before you do.\n\nYear 1: you're a different person. Not because of any single day, but because of 365 days of showing up. The compound effect in full force. Measure backward, always.",
+          "action": "Write where you want to be in 6 months. Be specific: weight, energy, routine, how you feel.",
+          "challenge": "Share your 6-month vision with Billy. Then write where you were 6 weeks ago. See the distance you already covered.",
+          "quiz": {
+            "question": "At what point do body composition changes typically become visible to others?",
+            "options": [
+              "A) Week 2",
+              "B) Month 1",
+              "C) Around Month 6",
+              "D) Only after 2+ years"
+            ],
+            "correct": "C",
+            "explanation": "Around 6 months, most people see 10-15% body composition change \u2014 that's when others start noticing. The first months are building the invisible foundation."
+          },
+          "tigse_tags": [
+            "T",
+            "G"
+          ]
+        },
+        {
+          "day": 42,
+          "title": "Your Identity \u2014 'I'm Someone Who...'",
+          "identity": "You're becoming someone who has already become.",
+          "content": "Your current self would barely recognize your future self. Ben Hardy's exercise:\n\nWrite down: Who was I 42 days ago? Who am I now? Who will I be in 6 months? The distance between those three answers is what you built here.\n\nPersonality isn't permanent. Every identity statement has been rewiring your self-concept. Not fluff \u2014 evidence. You logged the meals. Tracked the sleep. Showed up.\n\nFinal prompt: who are you now? Not who you're becoming. Who you ARE.",
+          "action": "Write three descriptions: Who I was 42 days ago. Who I am now. Who I will be in 6 months. Read them back. Feel the distance.",
+          "challenge": "Send Billy your identity statement. Make it present tense: 'I am someone who...' Then celebrate it. You earned this.",
+          "quiz": {
+            "question": "When does an identity statement stop being aspirational and start being descriptive?",
+            "options": [
+              "A) When you feel confident enough",
+              "B) When you've repeatedly done the behavior it describes",
+              "C) After 21 days",
+              "D) When someone else validates it"
+            ],
+            "correct": "B",
+            "explanation": "Identity becomes real when it's backed by repeated behavior. You don't need to feel it first \u2014 the actions come first, the belief follows."
+          },
+          "tigse_tags": [
+            "I",
+            "T"
+          ]
+        },
+        {
+          "day": 43,
+          "title": "Graduation \u2014 You're Not a Beginner Anymore",
+          "identity": "You're someone who built a system and made it stick.",
+          "content": "42 days. Six weeks. Six pillars. Hundreds of data points that prove you can do this.\n\nYou started with one thing: make your bedroom cool and dark. Now you have a complete health system \u2014 sleep, food, exercise, journal, religious meditation, meditation \u2014 tracked, scored, and refined with real data.\n\nYou're not a beginner anymore. The Cascade Academy taught you the system. Now you run it. Keep logging, keep checking scores, keep adjusting. Billy's still here.\n\nThe system works. You proved it.",
+          "action": "Do your full routine one more time. All 6 pillars. Log everything. This is your graduation day.",
+          "challenge": "Tell Billy: what's the one thing you know now that you didn't know 42 days ago?",
+          "quiz": {
+            "question": "What's the most important thing to do AFTER completing the Cascade Academy?",
+            "options": [
+              "A) Start a new program",
+              "B) Take a week off",
+              "C) Keep running the system \u2014 log, score, adjust",
+              "D) Switch to a harder routine"
+            ],
+            "correct": "C",
+            "explanation": "The system IS the program. Keep logging, keep scoring, keep adjusting. The Cascade taught you how. Now you just maintain and refine."
+          },
+          "tigse_tags": [
+            "I",
+            "T",
+            "S"
+          ]
+        }
+      ]
+    }
+  ]
+}
